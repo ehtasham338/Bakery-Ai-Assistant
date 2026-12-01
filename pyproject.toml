@@ -1,0 +1,28 @@
+[project]
+name = "bakery-ai-service"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "dev-ehtasham", email = "ehtasham@owasoftltd.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.165.0",
+    "httpx>=0.28.1",
+    "langgraph>=1.2.24",
+    "litellm>=1.110.0",
+    "mcp>=1.9,<2",
+    "pymupdf>=2.2",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=6.3.0",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+bakery-ai-service = "bakery_ai_service:main"
+
+[build-system]
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"

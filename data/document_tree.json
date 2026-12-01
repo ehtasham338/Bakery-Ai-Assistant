@@ -1,0 +1,1828 @@
+{
+    "id": "BAKERY-KNOWLEDGE-BASE",
+    "name": "Bakery Knowledge Base",
+    "type": "root",
+    "metadata": {},
+    "children": [
+        {
+            "id": "DOC-CAT-002",
+            "name": "02_Product_Catalog_Recipes_Allergen_Guide.pdf",
+            "type": "document",
+            "metadata": {
+                "document_id": "DOC-CAT-002",
+                "document_name": "02_Product_Catalog_Recipes_Allergen_Guide.pdf",
+                "source_type": "pdf",
+                "total_pages": 6
+            },
+            "children": [
+                {
+                    "id": "DOC-CAT-002-SECTION-Unclassified_Section",
+                    "name": "Unclassified Section",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-CAT-002-PAGE-001",
+                            "name": "Page 1",
+                            "type": "page",
+                            "metadata": {
+                                "document_id": "DOC-CAT-002",
+                                "page_number": 1,
+                                "total_pages": 6,
+                                "content_type": "text_and_tables",
+                                "section_path": [
+                                    "Unclassified Section"
+                                ],
+                                "character_count": 839,
+                                "content": "SWEET CRUMBS BAKERY DOC-CAT-002\nProduct Catalog, Recipes & Allergen\nGuide\nProduct codes, prices, shelf life, allergens, standard recipes and ingredient\nmaster list\nDocument code DOC-CAT-002\nVersion 1.4\nEffective date 01 October 2026\nOwner Head Baker and Quality Manager\nCurrency PKR (Pakistani Rupee). Catalog prices exclude sales tax.\nSOP-OPS-001 (Operations and Food Safety SOP Manual); DOC-POL-003 (Business Policies\nRelated documents and Admin Panel User Guide)\nNote: Sweet Crumbs Bakery is a fictional business. All names, prices, limits and rules in this document are invented sample\ndata for building and testing a RAG application.\nContents\n1. How to Read This Catalog\n2. Product Catalog\n3. Allergen Matrix\n4. Standard Recipes\n5. Ingredient Master List and Suppliers\nInternal use only | Fictional sample document for learning Page 1",
+                                "retrieval_text": "SWEET CRUMBS BAKERY DOC-CAT-002\nProduct Catalog, Recipes & Allergen\nGuide\nProduct codes, prices, shelf life, allergens, standard recipes and ingredient\nmaster list\nDocument code DOC-CAT-002\nVersion 1.4\nEffective date 01 October 2026\nOwner Head Baker and Quality Manager\nCurrency PKR (Pakistani Rupee). Catalog prices exclude sales tax.\nSOP-OPS-001 (Operations and Food Safety SOP Manual); DOC-POL-003 (Business Policies\nRelated documents and Admin Panel User Guide)\nNote: Sweet Crumbs Bakery is a fictional business. All names, prices, limits and rules in this document are invented sample\ndata for building and testing a RAG application.\nContents\n1. How to Read This Catalog\n2. Product Catalog\n3. Allergen Matrix\n4. Standard Recipes\n5. Ingredient Master List and Suppliers\nInternal use only | Fictional sample document for learning Page 1\n\nEXTRACTED TABLES:\nDocument code | DOC-CAT-002\nVersion | 1.4\nEffective date | 01 October 2026\nOwner | Head Baker and Quality Manager\nCurrency | PKR (Pakistani Rupee). Catalog prices exclude sales tax.\nRelated documents | SOP-OPS-001 (Operations and Food Safety SOP Manual); DOC-POL-003 (Business Policies\nand Admin Panel User Guide)"
+                            },
+                            "children": [
+                                {
+                                    "id": "DOC-CAT-002-PAGE-001-TABLE-1",
+                                    "name": "Table 1",
+                                    "type": "table",
+                                    "metadata": {
+                                        "table_index": 1,
+                                        "bbox": [
+                                            56.692909240722656,
+                                            255.22836303710938,
+                                            538.5827026367188,
+                                            392.2283630371094
+                                        ],
+                                        "rows": [
+                                            [
+                                                "Document code",
+                                                "DOC-CAT-002"
+                                            ],
+                                            [
+                                                "Version",
+                                                "1.4"
+                                            ],
+                                            [
+                                                "Effective date",
+                                                "01 October 2026"
+                                            ],
+                                            [
+                                                "Owner",
+                                                "Head Baker and Quality Manager"
+                                            ],
+                                            [
+                                                "Currency",
+                                                "PKR (Pakistani Rupee). Catalog prices exclude sales tax."
+                                            ],
+                                            [
+                                                "Related documents",
+                                                "SOP-OPS-001 (Operations and Food Safety SOP Manual); DOC-POL-003 (Business Policies\nand Admin Panel User Guide)"
+                                            ]
+                                        ]
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-CAT-002-SECTION-2._Product_Catalog",
+                    "name": "2. Product Catalog",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-CAT-002-SECTION-2._Product_Catalog-2.1_Cake_sizes",
+                            "name": "2.1 Cake sizes",
+                            "type": "section",
+                            "metadata": {},
+                            "children": [
+                                {
+                                    "id": "DOC-CAT-002-PAGE-002",
+                                    "name": "Page 2",
+                                    "type": "page",
+                                    "metadata": {
+                                        "document_id": "DOC-CAT-002",
+                                        "page_number": 2,
+                                        "total_pages": 6,
+                                        "content_type": "text_and_tables",
+                                        "section_path": [
+                                            "2. Product Catalog",
+                                            "2.1 Cake sizes"
+                                        ],
+                                        "character_count": 1940,
+                                        "content": "SWEET CRUMBS BAKERY DOC-CAT-002\n1. How to Read This Catalog\nEvery product has a code made of a two-letter category and a three-digit number. The same code is used in\nthe Admin Panel, on invoices and on labels. Ingredient codes start with IG.\nPrefix Category Example\nBR Bread and rolls BR-001 Milk Bread\nCK Cakes and cupcakes CK-001 Chocolate Fudge Cake\nCO Cookies and biscuits CO-002 Pistachio Nankhatai\nSV Savory items SV-001 Chicken Patty\nRK Rusk RK-001 Milk Rusk\nIG Ingredients and packaging IG-001 Flour (maida)\nLive stock quantities are not stored in this document. They change every day and are available only from\nthe Admin Panel (or the AI assistant's inventory tools). This document contains the fixed rules, prices and\nspecifications.\n2. Product Catalog\nCode Product Size / unit Price (PKR) Shelf life Storage\nBR-001 Milk Bread 1 loaf, 600 g 220 2 days Room temp\nBR-002 Whole Wheat Bread 1 loaf, 650 g 280 3 days Room temp\nBR-003 Dinner Rolls Pack of 6 240 2 days Room temp\nCK-001 Chocolate Fudge Cake 1 lb 1,650 3 days Chilled 0-5°C\nCK-002 Black Forest Cake 1 lb 1,750 2 days Chilled 0-5°C\nCK-003 Vanilla Sponge Cake 1 lb 1,200 4 days Room temp\nCK-004 Red Velvet Cake 1 lb 1,950 3 days Chilled 0-5°C\nCK-005 Rice-Flour Vanilla Cake 1 lb 1,800 3 days Room temp\nCK-006 Chocolate Cupcakes Box of 6 900 3 days Room temp\nCO-001 Chocolate Chip Cookies Box of 12 650 7 days Airtight box\nCO-002 Pistachio Nankhatai Box of 12 550 10 days Airtight box\nSV-001 Chicken Patty Each 150 Same day Hot cabinet 63°C+\nSV-002 Chicken Samosa Each 60 Same day Hot cabinet 63°C+\nRK-001 Milk Rusk Pack, 400 g 420 30 days Airtight pack\n2.1 Cake sizes\nCake prices in the catalog are for 1 lb. Other sizes use a price multiplier on the 1 lb price, rounded to the\nnearest PKR 50. Example: Chocolate Fudge Cake (CK-001) 2 lb costs PKR 3,200.\nSize Multiplier Serves (approx.)\n1 lb x 1.00 4 to 6\nInternal use only | Fictional sample document for learning Page 2",
+                                        "retrieval_text": "Document section: 2. Product Catalog > 2.1 Cake sizes\n\nSWEET CRUMBS BAKERY DOC-CAT-002\n1. How to Read This Catalog\nEvery product has a code made of a two-letter category and a three-digit number. The same code is used in\nthe Admin Panel, on invoices and on labels. Ingredient codes start with IG.\nPrefix Category Example\nBR Bread and rolls BR-001 Milk Bread\nCK Cakes and cupcakes CK-001 Chocolate Fudge Cake\nCO Cookies and biscuits CO-002 Pistachio Nankhatai\nSV Savory items SV-001 Chicken Patty\nRK Rusk RK-001 Milk Rusk\nIG Ingredients and packaging IG-001 Flour (maida)\nLive stock quantities are not stored in this document. They change every day and are available only from\nthe Admin Panel (or the AI assistant's inventory tools). This document contains the fixed rules, prices and\nspecifications.\n2. Product Catalog\nCode Product Size / unit Price (PKR) Shelf life Storage\nBR-001 Milk Bread 1 loaf, 600 g 220 2 days Room temp\nBR-002 Whole Wheat Bread 1 loaf, 650 g 280 3 days Room temp\nBR-003 Dinner Rolls Pack of 6 240 2 days Room temp\nCK-001 Chocolate Fudge Cake 1 lb 1,650 3 days Chilled 0-5°C\nCK-002 Black Forest Cake 1 lb 1,750 2 days Chilled 0-5°C\nCK-003 Vanilla Sponge Cake 1 lb 1,200 4 days Room temp\nCK-004 Red Velvet Cake 1 lb 1,950 3 days Chilled 0-5°C\nCK-005 Rice-Flour Vanilla Cake 1 lb 1,800 3 days Room temp\nCK-006 Chocolate Cupcakes Box of 6 900 3 days Room temp\nCO-001 Chocolate Chip Cookies Box of 12 650 7 days Airtight box\nCO-002 Pistachio Nankhatai Box of 12 550 10 days Airtight box\nSV-001 Chicken Patty Each 150 Same day Hot cabinet 63°C+\nSV-002 Chicken Samosa Each 60 Same day Hot cabinet 63°C+\nRK-001 Milk Rusk Pack, 400 g 420 30 days Airtight pack\n2.1 Cake sizes\nCake prices in the catalog are for 1 lb. Other sizes use a price multiplier on the 1 lb price, rounded to the\nnearest PKR 50. Example: Chocolate Fudge Cake (CK-001) 2 lb costs PKR 3,200.\nSize Multiplier Serves (approx.)\n1 lb x 1.00 4 to 6\nInternal use only | Fictional sample document for learning Page 2\n\nEXTRACTED TABLES:\nPrefix | Category | Example\nBR | Bread and rolls | BR-001 Milk Bread\nCK | Cakes and cupcakes | CK-001 Chocolate Fudge Cake\nCO | Cookies and biscuits | CO-002 Pistachio Nankhatai\nSV | Savory items | SV-001 Chicken Patty\nRK | Rusk | RK-001 Milk Rusk\nIG | Ingredients and packaging | IG-001 Flour (maida)\n\nCode | Product | Size / unit | Price (PKR) | Shelf life | Storage\nBR-001 | Milk Bread | 1 loaf, 600 g | 220 | 2 days | Room temp\nBR-002 | Whole Wheat Bread | 1 loaf, 650 g | 280 | 3 days | Room temp\nBR-003 | Dinner Rolls | Pack of 6 | 240 | 2 days | Room temp\nCK-001 | Chocolate Fudge Cake | 1 lb | 1,650 | 3 days | Chilled 0-5°C\nCK-002 | Black Forest Cake | 1 lb | 1,750 | 2 days | Chilled 0-5°C\nCK-003 | Vanilla Sponge Cake | 1 lb | 1,200 | 4 days | Room temp\nCK-004 | Red Velvet Cake | 1 lb | 1,950 | 3 days | Chilled 0-5°C\nCK-005 | Rice-Flour Vanilla Cake | 1 lb | 1,800 | 3 days | Room temp\nCK-006 | Chocolate Cupcakes | Box of 6 | 900 | 3 days | Room temp\nCO-001 | Chocolate Chip Cookies | Box of 12 | 650 | 7 days | Airtight box\nCO-002 | Pistachio Nankhatai | Box of 12 | 550 | 10 days | Airtight box\nSV-001 | Chicken Patty | Each | 150 | Same day | Hot cabinet 63°C+\nSV-002 | Chicken Samosa | Each | 60 | Same day | Hot cabinet 63°C+\nRK-001 | Milk Rusk | Pack, 400 g | 420 | 30 days | Airtight pack\n\nSize | Multiplier | Serves (approx.)\n1 lb | x 1.00 | 4 to 6"
+                                    },
+                                    "children": [
+                                        {
+                                            "id": "DOC-CAT-002-PAGE-002-TABLE-1",
+                                            "name": "Table 1",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 1,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    127.3621826171875,
+                                                    538.5827026367188,
+                                                    260.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Prefix",
+                                                        "Category",
+                                                        "Example"
+                                                    ],
+                                                    [
+                                                        "BR",
+                                                        "Bread and rolls",
+                                                        "BR-001 Milk Bread"
+                                                    ],
+                                                    [
+                                                        "CK",
+                                                        "Cakes and cupcakes",
+                                                        "CK-001 Chocolate Fudge Cake"
+                                                    ],
+                                                    [
+                                                        "CO",
+                                                        "Cookies and biscuits",
+                                                        "CO-002 Pistachio Nankhatai"
+                                                    ],
+                                                    [
+                                                        "SV",
+                                                        "Savory items",
+                                                        "SV-001 Chicken Patty"
+                                                    ],
+                                                    [
+                                                        "RK",
+                                                        "Rusk",
+                                                        "RK-001 Milk Rusk"
+                                                    ],
+                                                    [
+                                                        "IG",
+                                                        "Ingredients and packaging",
+                                                        "IG-001 Flour (maida)"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "id": "DOC-CAT-002-PAGE-002-TABLE-2",
+                                            "name": "Table 2",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 2,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    370.3621826171875,
+                                                    538.5827026367188,
+                                                    655.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Code",
+                                                        "Product",
+                                                        "Size / unit",
+                                                        "Price (PKR)",
+                                                        "Shelf life",
+                                                        "Storage"
+                                                    ],
+                                                    [
+                                                        "BR-001",
+                                                        "Milk Bread",
+                                                        "1 loaf, 600 g",
+                                                        "220",
+                                                        "2 days",
+                                                        "Room temp"
+                                                    ],
+                                                    [
+                                                        "BR-002",
+                                                        "Whole Wheat Bread",
+                                                        "1 loaf, 650 g",
+                                                        "280",
+                                                        "3 days",
+                                                        "Room temp"
+                                                    ],
+                                                    [
+                                                        "BR-003",
+                                                        "Dinner Rolls",
+                                                        "Pack of 6",
+                                                        "240",
+                                                        "2 days",
+                                                        "Room temp"
+                                                    ],
+                                                    [
+                                                        "CK-001",
+                                                        "Chocolate Fudge Cake",
+                                                        "1 lb",
+                                                        "1,650",
+                                                        "3 days",
+                                                        "Chilled 0-5°C"
+                                                    ],
+                                                    [
+                                                        "CK-002",
+                                                        "Black Forest Cake",
+                                                        "1 lb",
+                                                        "1,750",
+                                                        "2 days",
+                                                        "Chilled 0-5°C"
+                                                    ],
+                                                    [
+                                                        "CK-003",
+                                                        "Vanilla Sponge Cake",
+                                                        "1 lb",
+                                                        "1,200",
+                                                        "4 days",
+                                                        "Room temp"
+                                                    ],
+                                                    [
+                                                        "CK-004",
+                                                        "Red Velvet Cake",
+                                                        "1 lb",
+                                                        "1,950",
+                                                        "3 days",
+                                                        "Chilled 0-5°C"
+                                                    ],
+                                                    [
+                                                        "CK-005",
+                                                        "Rice-Flour Vanilla Cake",
+                                                        "1 lb",
+                                                        "1,800",
+                                                        "3 days",
+                                                        "Room temp"
+                                                    ],
+                                                    [
+                                                        "CK-006",
+                                                        "Chocolate Cupcakes",
+                                                        "Box of 6",
+                                                        "900",
+                                                        "3 days",
+                                                        "Room temp"
+                                                    ],
+                                                    [
+                                                        "CO-001",
+                                                        "Chocolate Chip Cookies",
+                                                        "Box of 12",
+                                                        "650",
+                                                        "7 days",
+                                                        "Airtight box"
+                                                    ],
+                                                    [
+                                                        "CO-002",
+                                                        "Pistachio Nankhatai",
+                                                        "Box of 12",
+                                                        "550",
+                                                        "10 days",
+                                                        "Airtight box"
+                                                    ],
+                                                    [
+                                                        "SV-001",
+                                                        "Chicken Patty",
+                                                        "Each",
+                                                        "150",
+                                                        "Same day",
+                                                        "Hot cabinet 63°C+"
+                                                    ],
+                                                    [
+                                                        "SV-002",
+                                                        "Chicken Samosa",
+                                                        "Each",
+                                                        "60",
+                                                        "Same day",
+                                                        "Hot cabinet 63°C+"
+                                                    ],
+                                                    [
+                                                        "RK-001",
+                                                        "Milk Rusk",
+                                                        "Pack, 400 g",
+                                                        "420",
+                                                        "30 days",
+                                                        "Airtight pack"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "id": "DOC-CAT-002-PAGE-002-TABLE-3",
+                                            "name": "Table 3",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 3,
+                                                "bbox": [
+                                                    61.692909240722656,
+                                                    732.5636596679688,
+                                                    355.07061767578125,
+                                                    758.0576782226562
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Size",
+                                                        "Multiplier",
+                                                        "Serves (approx.)"
+                                                    ],
+                                                    [
+                                                        "1 lb",
+                                                        "x 1.00",
+                                                        "4 to 6"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-CAT-002-SECTION-3._Allergen_Matrix",
+                    "name": "3. Allergen Matrix",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-CAT-002-PAGE-003",
+                            "name": "Page 3",
+                            "type": "page",
+                            "metadata": {
+                                "document_id": "DOC-CAT-002",
+                                "page_number": 3,
+                                "total_pages": 6,
+                                "content_type": "text_and_tables",
+                                "section_path": [
+                                    "3. Allergen Matrix"
+                                ],
+                                "character_count": 1665,
+                                "content": "SWEET CRUMBS BAKERY DOC-CAT-002\nSize Multiplier Serves (approx.)\n2 lb x 1.95 8 to 12\n3 lb x 2.85 14 to 18\n5 lb x 4.60 25 to 30\n2.2 Add-ons for cakes\nAdd-on Price (PKR) Notice needed\nName or short message on cake 100 Normal cake lead time\nPhoto print topper 500 72 hours\nCake box and ribbon (gift pack) 150 Normal cake lead time\nExtra candles (set) 50 None\nCustom cake designs require at least 48 hours notice; photo cakes require 72 hours. Full order policy is in\nDOC-POL-003.\n3. Allergen Matrix\nY means the product contains the allergen as an ingredient. A dash means it is not an ingredient. This table\nis the only approved source for answering allergen questions. Peanuts are not used as an ingredient in any\nproduct.\nCode Product Gluten Egg Milk Tree nuts Soy Sesame\nBR-001 Milk Bread Y - Y - Y -\nBR-002 Whole Wheat Bread Y - - - Y Y\nBR-003 Dinner Rolls Y Y Y - Y Y\nCK-001 Chocolate Fudge Cake Y Y Y - Y -\nCK-002 Black Forest Cake Y Y Y - Y -\nCK-003 Vanilla Sponge Cake Y Y Y - - -\nCK-004 Red Velvet Cake Y Y Y - Y -\nCK-005 Rice-Flour Vanilla Cake No* Y Y - - -\nCK-006 Chocolate Cupcakes Y Y Y - Y -\nCO-001 Chocolate Chip Cookies Y Y Y - Y -\nCO-002 Pistachio Nankhatai Y - Y Y - -\nSV-001 Chicken Patty Y Y Y - Y -\nSV-002 Chicken Samosa Y - - - - -\nRK-001 Milk Rusk Y Y Y - - -\n* CK-005 contains no wheat ingredient, but it is made in a shared kitchen and may contain traces of gluten.\nIt is not suitable for customers with celiac disease (see SOP-ALG-003, section 4.3). All products made in\nthe main kitchen may contain traces of tree nuts because Pistachio Nankhatai (CO-002) is produced there.\nInternal use only | Fictional sample document for learning Page 3",
+                                "retrieval_text": "Document section: 3. Allergen Matrix\n\nSWEET CRUMBS BAKERY DOC-CAT-002\nSize Multiplier Serves (approx.)\n2 lb x 1.95 8 to 12\n3 lb x 2.85 14 to 18\n5 lb x 4.60 25 to 30\n2.2 Add-ons for cakes\nAdd-on Price (PKR) Notice needed\nName or short message on cake 100 Normal cake lead time\nPhoto print topper 500 72 hours\nCake box and ribbon (gift pack) 150 Normal cake lead time\nExtra candles (set) 50 None\nCustom cake designs require at least 48 hours notice; photo cakes require 72 hours. Full order policy is in\nDOC-POL-003.\n3. Allergen Matrix\nY means the product contains the allergen as an ingredient. A dash means it is not an ingredient. This table\nis the only approved source for answering allergen questions. Peanuts are not used as an ingredient in any\nproduct.\nCode Product Gluten Egg Milk Tree nuts Soy Sesame\nBR-001 Milk Bread Y - Y - Y -\nBR-002 Whole Wheat Bread Y - - - Y Y\nBR-003 Dinner Rolls Y Y Y - Y Y\nCK-001 Chocolate Fudge Cake Y Y Y - Y -\nCK-002 Black Forest Cake Y Y Y - Y -\nCK-003 Vanilla Sponge Cake Y Y Y - - -\nCK-004 Red Velvet Cake Y Y Y - Y -\nCK-005 Rice-Flour Vanilla Cake No* Y Y - - -\nCK-006 Chocolate Cupcakes Y Y Y - Y -\nCO-001 Chocolate Chip Cookies Y Y Y - Y -\nCO-002 Pistachio Nankhatai Y - Y Y - -\nSV-001 Chicken Patty Y Y Y - Y -\nSV-002 Chicken Samosa Y - - - - -\nRK-001 Milk Rusk Y Y Y - - -\n* CK-005 contains no wheat ingredient, but it is made in a shared kitchen and may contain traces of gluten.\nIt is not suitable for customers with celiac disease (see SOP-ALG-003, section 4.3). All products made in\nthe main kitchen may contain traces of tree nuts because Pistachio Nankhatai (CO-002) is produced there.\nInternal use only | Fictional sample document for learning Page 3\n\nEXTRACTED TABLES:\nAdd-on | Price (PKR) | Notice needed\nName or short message on cake | 100 | Normal cake lead time\nPhoto print topper | 500 | 72 hours\nCake box and ribbon (gift pack) | 150 | Normal cake lead time\nExtra candles (set) | 50 | None\n\nCode | Product | Gluten | Egg | Milk | Tree nuts | Soy | Sesame\nBR-001 | Milk Bread | Y | - | Y | - | Y | -\nBR-002 | Whole Wheat Bread | Y | - | - | - | Y | Y\nBR-003 | Dinner Rolls | Y | Y | Y | - | Y | Y\nCK-001 | Chocolate Fudge Cake | Y | Y | Y | - | Y | -\nCK-002 | Black Forest Cake | Y | Y | Y | - | Y | -\nCK-003 | Vanilla Sponge Cake | Y | Y | Y | - | - | -\nCK-004 | Red Velvet Cake | Y | Y | Y | - | Y | -\nCK-005 | Rice-Flour Vanilla Cake | No* | Y | Y | - | - | -\nCK-006 | Chocolate Cupcakes | Y | Y | Y | - | Y | -\nCO-001 | Chocolate Chip Cookies | Y | Y | Y | - | Y | -\nCO-002 | Pistachio Nankhatai | Y | - | Y | Y | - | -\nSV-001 | Chicken Patty | Y | Y | Y | - | Y | -\nSV-002 | Chicken Samosa | Y | - | - | - | - | -\nRK-001 | Milk Rusk | Y | Y | Y | - | - | -\n\nSize | Multiplier | Serves (approx.)\n2 lb | x 1.95 | 8 to 12\n3 lb | x 2.85 | 14 to 18\n5 lb | x 4.60 | 25 to 30"
+                            },
+                            "children": [
+                                {
+                                    "id": "DOC-CAT-002-PAGE-003-TABLE-1",
+                                    "name": "Table 1",
+                                    "type": "table",
+                                    "metadata": {
+                                        "table_index": 1,
+                                        "bbox": [
+                                            56.692909240722656,
+                                            182.3621826171875,
+                                            538.5827026367188,
+                                            277.3621826171875
+                                        ],
+                                        "rows": [
+                                            [
+                                                "Add-on",
+                                                "Price (PKR)",
+                                                "Notice needed"
+                                            ],
+                                            [
+                                                "Name or short message on cake",
+                                                "100",
+                                                "Normal cake lead time"
+                                            ],
+                                            [
+                                                "Photo print topper",
+                                                "500",
+                                                "72 hours"
+                                            ],
+                                            [
+                                                "Cake box and ribbon (gift pack)",
+                                                "150",
+                                                "Normal cake lead time"
+                                            ],
+                                            [
+                                                "Extra candles (set)",
+                                                "50",
+                                                "None"
+                                            ]
+                                        ]
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "id": "DOC-CAT-002-PAGE-003-TABLE-2",
+                                    "name": "Table 2",
+                                    "type": "table",
+                                    "metadata": {
+                                        "table_index": 2,
+                                        "bbox": [
+                                            69.44882202148438,
+                                            403.3621826171875,
+                                            525.8267822265625,
+                                            688.3621826171875
+                                        ],
+                                        "rows": [
+                                            [
+                                                "Code",
+                                                "Product",
+                                                "Gluten",
+                                                "Egg",
+                                                "Milk",
+                                                "Tree nuts",
+                                                "Soy",
+                                                "Sesame"
+                                            ],
+                                            [
+                                                "BR-001",
+                                                "Milk Bread",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "-"
+                                            ],
+                                            [
+                                                "BR-002",
+                                                "Whole Wheat Bread",
+                                                "Y",
+                                                "-",
+                                                "-",
+                                                "-",
+                                                "Y",
+                                                "Y"
+                                            ],
+                                            [
+                                                "BR-003",
+                                                "Dinner Rolls",
+                                                "Y",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "Y"
+                                            ],
+                                            [
+                                                "CK-001",
+                                                "Chocolate Fudge Cake",
+                                                "Y",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "-"
+                                            ],
+                                            [
+                                                "CK-002",
+                                                "Black Forest Cake",
+                                                "Y",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "-"
+                                            ],
+                                            [
+                                                "CK-003",
+                                                "Vanilla Sponge Cake",
+                                                "Y",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "-",
+                                                "-"
+                                            ],
+                                            [
+                                                "CK-004",
+                                                "Red Velvet Cake",
+                                                "Y",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "-"
+                                            ],
+                                            [
+                                                "CK-005",
+                                                "Rice-Flour Vanilla Cake",
+                                                "No*",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "-",
+                                                "-"
+                                            ],
+                                            [
+                                                "CK-006",
+                                                "Chocolate Cupcakes",
+                                                "Y",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "-"
+                                            ],
+                                            [
+                                                "CO-001",
+                                                "Chocolate Chip Cookies",
+                                                "Y",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "-"
+                                            ],
+                                            [
+                                                "CO-002",
+                                                "Pistachio Nankhatai",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "-"
+                                            ],
+                                            [
+                                                "SV-001",
+                                                "Chicken Patty",
+                                                "Y",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "Y",
+                                                "-"
+                                            ],
+                                            [
+                                                "SV-002",
+                                                "Chicken Samosa",
+                                                "Y",
+                                                "-",
+                                                "-",
+                                                "-",
+                                                "-",
+                                                "-"
+                                            ],
+                                            [
+                                                "RK-001",
+                                                "Milk Rusk",
+                                                "Y",
+                                                "Y",
+                                                "Y",
+                                                "-",
+                                                "-",
+                                                "-"
+                                            ]
+                                        ]
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "id": "DOC-CAT-002-PAGE-003-TABLE-3",
+                                    "name": "Table 3",
+                                    "type": "table",
+                                    "metadata": {
+                                        "table_index": 3,
+                                        "bbox": [
+                                            61.692909240722656,
+                                            74.56368255615234,
+                                            355.07061767578125,
+                                            138.05767822265625
+                                        ],
+                                        "rows": [
+                                            [
+                                                "Size",
+                                                "Multiplier",
+                                                "Serves (approx.)"
+                                            ],
+                                            [
+                                                "2 lb",
+                                                "x 1.95",
+                                                "8 to 12"
+                                            ],
+                                            [
+                                                "3 lb",
+                                                "x 2.85",
+                                                "14 to 18"
+                                            ],
+                                            [
+                                                "5 lb",
+                                                "x 4.60",
+                                                "25 to 30"
+                                            ]
+                                        ]
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-CAT-002-SECTION-4._Standard_Recipes",
+                    "name": "4. Standard Recipes",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-CAT-002-SECTION-4._Standard_Recipes-RCP-002_Chocolate_Fudge_Cake_(CK-001)",
+                            "name": "RCP-002 Chocolate Fudge Cake (CK-001)",
+                            "type": "section",
+                            "metadata": {},
+                            "children": [
+                                {
+                                    "id": "DOC-CAT-002-PAGE-004",
+                                    "name": "Page 4",
+                                    "type": "page",
+                                    "metadata": {
+                                        "document_id": "DOC-CAT-002",
+                                        "page_number": 4,
+                                        "total_pages": 6,
+                                        "content_type": "text_and_tables",
+                                        "section_path": [
+                                            "4. Standard Recipes",
+                                            "RCP-002 Chocolate Fudge Cake (CK-001)"
+                                        ],
+                                        "character_count": 1633,
+                                        "content": "SWEET CRUMBS BAKERY DOC-CAT-002\n4. Standard Recipes\nRecipes below are standard batch recipes. Quantities must be weighed, not estimated. Deviations need\nHead Baker approval.\nRCP-001 Milk Bread (BR-001)\nYield: 10 loaves of 600 g. Prep time: 3 hours including proofing. Bake: 180°C for 28 to 30 minutes.\nIngredient Quantity Code\nFlour (maida) 4,000 g IG-001\nMilk 1,800 ml IG-005\nSugar 320 g IG-002\nSalt 70 g -\nInstant yeast 60 g IG-009\nButter 300 g IG-003\nBread improver 40 g -\nEggs (for egg wash) 2 IG-004\n1. Mix all dry ingredients, add milk and knead for 10 minutes until the dough is smooth and elastic.\n2. Add butter and knead for 4 more minutes.\n3. First proof: 60 minutes in a covered bowl at room temperature until doubled.\n4. Divide into 10 pieces of about 660 g, shape and place in loaf tins. Second proof: 45 minutes.\n5. Brush with egg wash and bake at 180°C for 28 to 30 minutes. Loaf must sound hollow when tapped.\n6. Cool for 30 minutes on a rack before slicing or bagging.\nRCP-002 Chocolate Fudge Cake (CK-001)\nYield: 2 cakes of 1 lb. Bake: 175°C for 35 to 40 minutes. Fridge rest: 2 hours before serving.\nIngredient Quantity Code\nFlour (maida) 300 g IG-001\nSugar 350 g IG-002\nCocoa powder 90 g IG-006\nBaking powder 8 g -\nEggs 4 large IG-004\nMilk 250 ml IG-005\nVegetable oil 120 ml -\nHot coffee or water 200 ml -\nGanache: dark chocolate 300 g IG-007\nGanache: fresh cream 300 ml IG-008\n1. Sift flour, cocoa and baking powder. Mix with sugar.\n2. Whisk eggs, milk and oil; combine with dry mix, then stir in the hot coffee or water. The batter will be\nthin.\nInternal use only | Fictional sample document for learning Page 4",
+                                        "retrieval_text": "Document section: 4. Standard Recipes > RCP-002 Chocolate Fudge Cake (CK-001)\n\nSWEET CRUMBS BAKERY DOC-CAT-002\n4. Standard Recipes\nRecipes below are standard batch recipes. Quantities must be weighed, not estimated. Deviations need\nHead Baker approval.\nRCP-001 Milk Bread (BR-001)\nYield: 10 loaves of 600 g. Prep time: 3 hours including proofing. Bake: 180°C for 28 to 30 minutes.\nIngredient Quantity Code\nFlour (maida) 4,000 g IG-001\nMilk 1,800 ml IG-005\nSugar 320 g IG-002\nSalt 70 g -\nInstant yeast 60 g IG-009\nButter 300 g IG-003\nBread improver 40 g -\nEggs (for egg wash) 2 IG-004\n1. Mix all dry ingredients, add milk and knead for 10 minutes until the dough is smooth and elastic.\n2. Add butter and knead for 4 more minutes.\n3. First proof: 60 minutes in a covered bowl at room temperature until doubled.\n4. Divide into 10 pieces of about 660 g, shape and place in loaf tins. Second proof: 45 minutes.\n5. Brush with egg wash and bake at 180°C for 28 to 30 minutes. Loaf must sound hollow when tapped.\n6. Cool for 30 minutes on a rack before slicing or bagging.\nRCP-002 Chocolate Fudge Cake (CK-001)\nYield: 2 cakes of 1 lb. Bake: 175°C for 35 to 40 minutes. Fridge rest: 2 hours before serving.\nIngredient Quantity Code\nFlour (maida) 300 g IG-001\nSugar 350 g IG-002\nCocoa powder 90 g IG-006\nBaking powder 8 g -\nEggs 4 large IG-004\nMilk 250 ml IG-005\nVegetable oil 120 ml -\nHot coffee or water 200 ml -\nGanache: dark chocolate 300 g IG-007\nGanache: fresh cream 300 ml IG-008\n1. Sift flour, cocoa and baking powder. Mix with sugar.\n2. Whisk eggs, milk and oil; combine with dry mix, then stir in the hot coffee or water. The batter will be\nthin.\nInternal use only | Fictional sample document for learning Page 4\n\nEXTRACTED TABLES:\nIngredient | Quantity | Code\nFlour (maida) | 4,000 g | IG-001\nMilk | 1,800 ml | IG-005\nSugar | 320 g | IG-002\nSalt | 70 g | -\nInstant yeast | 60 g | IG-009\nButter | 300 g | IG-003\nBread improver | 40 g | -\nEggs (for egg wash) | 2 | IG-004\n\nIngredient | Quantity | Code\nFlour (maida) | 300 g | IG-001\nSugar | 350 g | IG-002\nCocoa powder | 90 g | IG-006\nBaking powder | 8 g | -\nEggs | 4 large | IG-004\nMilk | 250 ml | IG-005\nVegetable oil | 120 ml | -\nHot coffee or water | 200 ml | -\nGanache: dark chocolate | 300 g | IG-007\nGanache: fresh cream | 300 ml | IG-008"
+                                    },
+                                    "children": [
+                                        {
+                                            "id": "DOC-CAT-002-PAGE-004-TABLE-1",
+                                            "name": "Table 1",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 1,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    170.3621826171875,
+                                                    538.5827026367188,
+                                                    341.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Ingredient",
+                                                        "Quantity",
+                                                        "Code"
+                                                    ],
+                                                    [
+                                                        "Flour (maida)",
+                                                        "4,000 g",
+                                                        "IG-001"
+                                                    ],
+                                                    [
+                                                        "Milk",
+                                                        "1,800 ml",
+                                                        "IG-005"
+                                                    ],
+                                                    [
+                                                        "Sugar",
+                                                        "320 g",
+                                                        "IG-002"
+                                                    ],
+                                                    [
+                                                        "Salt",
+                                                        "70 g",
+                                                        "-"
+                                                    ],
+                                                    [
+                                                        "Instant yeast",
+                                                        "60 g",
+                                                        "IG-009"
+                                                    ],
+                                                    [
+                                                        "Butter",
+                                                        "300 g",
+                                                        "IG-003"
+                                                    ],
+                                                    [
+                                                        "Bread improver",
+                                                        "40 g",
+                                                        "-"
+                                                    ],
+                                                    [
+                                                        "Eggs (for egg wash)",
+                                                        "2",
+                                                        "IG-004"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "id": "DOC-CAT-002-PAGE-004-TABLE-2",
+                                            "name": "Table 2",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 2,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    497.3621826171875,
+                                                    538.5827026367188,
+                                                    706.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Ingredient",
+                                                        "Quantity",
+                                                        "Code"
+                                                    ],
+                                                    [
+                                                        "Flour (maida)",
+                                                        "300 g",
+                                                        "IG-001"
+                                                    ],
+                                                    [
+                                                        "Sugar",
+                                                        "350 g",
+                                                        "IG-002"
+                                                    ],
+                                                    [
+                                                        "Cocoa powder",
+                                                        "90 g",
+                                                        "IG-006"
+                                                    ],
+                                                    [
+                                                        "Baking powder",
+                                                        "8 g",
+                                                        "-"
+                                                    ],
+                                                    [
+                                                        "Eggs",
+                                                        "4 large",
+                                                        "IG-004"
+                                                    ],
+                                                    [
+                                                        "Milk",
+                                                        "250 ml",
+                                                        "IG-005"
+                                                    ],
+                                                    [
+                                                        "Vegetable oil",
+                                                        "120 ml",
+                                                        "-"
+                                                    ],
+                                                    [
+                                                        "Hot coffee or water",
+                                                        "200 ml",
+                                                        "-"
+                                                    ],
+                                                    [
+                                                        "Ganache: dark chocolate",
+                                                        "300 g",
+                                                        "IG-007"
+                                                    ],
+                                                    [
+                                                        "Ganache: fresh cream",
+                                                        "300 ml",
+                                                        "IG-008"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-CAT-002-SECTION-5._Ingredient_Master_List_and_Suppliers",
+                    "name": "5. Ingredient Master List and Suppliers",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-CAT-002-PAGE-005",
+                            "name": "Page 5",
+                            "type": "page",
+                            "metadata": {
+                                "document_id": "DOC-CAT-002",
+                                "page_number": 5,
+                                "total_pages": 6,
+                                "content_type": "text_and_tables",
+                                "section_path": [
+                                    "5. Ingredient Master List and Suppliers"
+                                ],
+                                "character_count": 2077,
+                                "content": "SWEET CRUMBS BAKERY DOC-CAT-002\n3. Divide between two greased 1 lb tins and bake at 175°C for 35 to 40 minutes. A skewer should come\nout clean.\n4. Cool completely. Heat cream until steaming, pour over chopped chocolate, stir until glossy.\n5. Cover cakes with ganache and refrigerate at 0 to 5°C for at least 2 hours.\nRCP-003 Chicken Patty Filling (SV-001)\nYield: filling for 40 patties. Bake: 200°C for 20 to 22 minutes. Uses 40 puff pastry sheets.\nIngredient Quantity Code\nBoneless chicken 3,000 g IG-010\nOnion, chopped 600 g -\nButter 150 g IG-003\nFlour (for white sauce) 150 g IG-001\nMilk 1,000 ml IG-005\nBlack pepper, salt, soy sauce As per recipe card -\nEgg wash 3 eggs IG-004\n1. Boil and shred the chicken. Core temperature must reach at least 75°C; record it in the batch log.\n2. Cook onion in butter, add flour, then milk, to make a thick white sauce. Season and fold in chicken.\n3. Cool the filling to 5°C or below within 2 hours before filling pastry (danger zone rule, SOP-TMP-002).\n4. Fill pastry, brush with egg wash and bake at 200°C for 20 to 22 minutes until golden.\n5. Move to the hot-holding cabinet at 63°C or above. Sell or discard within 2 hours.\n5. Ingredient Master List and Suppliers\nReorder level is the stock quantity at or below which a purchase draft should be created. Par level is the\ntarget quantity to order up to. Order quantity = par level minus current stock.\nReorder Code Ingredient Unit Par level Supplier Lead time level\nIG-001 Flour (maida) kg 30 100 Al-Noor Flour Mills 2 days\nIG-002 Sugar kg 10 40 City Traders 1 day\nIG-003 Butter kg 5 20 Dairy Fresh 1 day\nIG-004 Eggs pcs 50 200 Rana Poultry 1 day\nIG-005 Milk L 20 60 Dairy Fresh 1 day\nIG-006 Cocoa powder kg 2 8 Metro Foods 3 days\nIG-007 Dark chocolate kg 3 10 Metro Foods 3 days\nIG-008 Fresh cream L 8 24 Dairy Fresh 1 day\nIG-009 Instant yeast kg 1 3 Metro Foods 3 days\nIG-010 Boneless chicken kg 8 20 Rana Poultry 1 day\nIG-011 Pistachio kg 1 3 City Traders 2 days\nIG-012 Cake boxes pcs 30 120 PackPro Packaging 4 days\nInternal use only | Fictional sample document for learning Page 5",
+                                "retrieval_text": "Document section: 5. Ingredient Master List and Suppliers\n\nSWEET CRUMBS BAKERY DOC-CAT-002\n3. Divide between two greased 1 lb tins and bake at 175°C for 35 to 40 minutes. A skewer should come\nout clean.\n4. Cool completely. Heat cream until steaming, pour over chopped chocolate, stir until glossy.\n5. Cover cakes with ganache and refrigerate at 0 to 5°C for at least 2 hours.\nRCP-003 Chicken Patty Filling (SV-001)\nYield: filling for 40 patties. Bake: 200°C for 20 to 22 minutes. Uses 40 puff pastry sheets.\nIngredient Quantity Code\nBoneless chicken 3,000 g IG-010\nOnion, chopped 600 g -\nButter 150 g IG-003\nFlour (for white sauce) 150 g IG-001\nMilk 1,000 ml IG-005\nBlack pepper, salt, soy sauce As per recipe card -\nEgg wash 3 eggs IG-004\n1. Boil and shred the chicken. Core temperature must reach at least 75°C; record it in the batch log.\n2. Cook onion in butter, add flour, then milk, to make a thick white sauce. Season and fold in chicken.\n3. Cool the filling to 5°C or below within 2 hours before filling pastry (danger zone rule, SOP-TMP-002).\n4. Fill pastry, brush with egg wash and bake at 200°C for 20 to 22 minutes until golden.\n5. Move to the hot-holding cabinet at 63°C or above. Sell or discard within 2 hours.\n5. Ingredient Master List and Suppliers\nReorder level is the stock quantity at or below which a purchase draft should be created. Par level is the\ntarget quantity to order up to. Order quantity = par level minus current stock.\nReorder Code Ingredient Unit Par level Supplier Lead time level\nIG-001 Flour (maida) kg 30 100 Al-Noor Flour Mills 2 days\nIG-002 Sugar kg 10 40 City Traders 1 day\nIG-003 Butter kg 5 20 Dairy Fresh 1 day\nIG-004 Eggs pcs 50 200 Rana Poultry 1 day\nIG-005 Milk L 20 60 Dairy Fresh 1 day\nIG-006 Cocoa powder kg 2 8 Metro Foods 3 days\nIG-007 Dark chocolate kg 3 10 Metro Foods 3 days\nIG-008 Fresh cream L 8 24 Dairy Fresh 1 day\nIG-009 Instant yeast kg 1 3 Metro Foods 3 days\nIG-010 Boneless chicken kg 8 20 Rana Poultry 1 day\nIG-011 Pistachio kg 1 3 City Traders 2 days\nIG-012 Cake boxes pcs 30 120 PackPro Packaging 4 days\nInternal use only | Fictional sample document for learning Page 5\n\nEXTRACTED TABLES:\nIngredient | Quantity | Code\nBoneless chicken | 3,000 g | IG-010\nOnion, chopped | 600 g | -\nButter | 150 g | IG-003\nFlour (for white sauce) | 150 g | IG-001\nMilk | 1,000 ml | IG-005\nBlack pepper, salt, soy sauce | As per recipe card | -\nEgg wash | 3 eggs | IG-004\n\nCode | Ingredient | Unit | Reorder\nlevel | Par level | Supplier | Lead time\nIG-001 | Flour (maida) | kg | 30 | 100 | Al-Noor Flour Mills | 2 days\nIG-002 | Sugar | kg | 10 | 40 | City Traders | 1 day\nIG-003 | Butter | kg | 5 | 20 | Dairy Fresh | 1 day\nIG-004 | Eggs | pcs | 50 | 200 | Rana Poultry | 1 day\nIG-005 | Milk | L | 20 | 60 | Dairy Fresh | 1 day\nIG-006 | Cocoa powder | kg | 2 | 8 | Metro Foods | 3 days\nIG-007 | Dark chocolate | kg | 3 | 10 | Metro Foods | 3 days\nIG-008 | Fresh cream | L | 8 | 24 | Dairy Fresh | 1 day\nIG-009 | Instant yeast | kg | 1 | 3 | Metro Foods | 3 days\nIG-010 | Boneless chicken | kg | 8 | 20 | Rana Poultry | 1 day\nIG-011 | Pistachio | kg | 1 | 3 | City Traders | 2 days\nIG-012 | Cake boxes | pcs | 30 | 120 | PackPro Packaging | 4 days"
+                            },
+                            "children": [
+                                {
+                                    "id": "DOC-CAT-002-PAGE-005-TABLE-1",
+                                    "name": "Table 1",
+                                    "type": "table",
+                                    "metadata": {
+                                        "table_index": 1,
+                                        "bbox": [
+                                            56.692909240722656,
+                                            180.8621826171875,
+                                            538.5827026367188,
+                                            332.8621826171875
+                                        ],
+                                        "rows": [
+                                            [
+                                                "Ingredient",
+                                                "Quantity",
+                                                "Code"
+                                            ],
+                                            [
+                                                "Boneless chicken",
+                                                "3,000 g",
+                                                "IG-010"
+                                            ],
+                                            [
+                                                "Onion, chopped",
+                                                "600 g",
+                                                "-"
+                                            ],
+                                            [
+                                                "Butter",
+                                                "150 g",
+                                                "IG-003"
+                                            ],
+                                            [
+                                                "Flour (for white sauce)",
+                                                "150 g",
+                                                "IG-001"
+                                            ],
+                                            [
+                                                "Milk",
+                                                "1,000 ml",
+                                                "IG-005"
+                                            ],
+                                            [
+                                                "Black pepper, salt, soy sauce",
+                                                "As per recipe card",
+                                                "-"
+                                            ],
+                                            [
+                                                "Egg wash",
+                                                "3 eggs",
+                                                "IG-004"
+                                            ]
+                                        ]
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "id": "DOC-CAT-002-PAGE-005-TABLE-2",
+                                    "name": "Table 2",
+                                    "type": "table",
+                                    "metadata": {
+                                        "table_index": 2,
+                                        "bbox": [
+                                            70.86614227294922,
+                                            499.8621826171875,
+                                            524.409423828125,
+                                            757.8621826171875
+                                        ],
+                                        "rows": [
+                                            [
+                                                "Code",
+                                                "Ingredient",
+                                                "Unit",
+                                                "Reorder\nlevel",
+                                                "Par level",
+                                                "Supplier",
+                                                "Lead time"
+                                            ],
+                                            [
+                                                "IG-001",
+                                                "Flour (maida)",
+                                                "kg",
+                                                "30",
+                                                "100",
+                                                "Al-Noor Flour Mills",
+                                                "2 days"
+                                            ],
+                                            [
+                                                "IG-002",
+                                                "Sugar",
+                                                "kg",
+                                                "10",
+                                                "40",
+                                                "City Traders",
+                                                "1 day"
+                                            ],
+                                            [
+                                                "IG-003",
+                                                "Butter",
+                                                "kg",
+                                                "5",
+                                                "20",
+                                                "Dairy Fresh",
+                                                "1 day"
+                                            ],
+                                            [
+                                                "IG-004",
+                                                "Eggs",
+                                                "pcs",
+                                                "50",
+                                                "200",
+                                                "Rana Poultry",
+                                                "1 day"
+                                            ],
+                                            [
+                                                "IG-005",
+                                                "Milk",
+                                                "L",
+                                                "20",
+                                                "60",
+                                                "Dairy Fresh",
+                                                "1 day"
+                                            ],
+                                            [
+                                                "IG-006",
+                                                "Cocoa powder",
+                                                "kg",
+                                                "2",
+                                                "8",
+                                                "Metro Foods",
+                                                "3 days"
+                                            ],
+                                            [
+                                                "IG-007",
+                                                "Dark chocolate",
+                                                "kg",
+                                                "3",
+                                                "10",
+                                                "Metro Foods",
+                                                "3 days"
+                                            ],
+                                            [
+                                                "IG-008",
+                                                "Fresh cream",
+                                                "L",
+                                                "8",
+                                                "24",
+                                                "Dairy Fresh",
+                                                "1 day"
+                                            ],
+                                            [
+                                                "IG-009",
+                                                "Instant yeast",
+                                                "kg",
+                                                "1",
+                                                "3",
+                                                "Metro Foods",
+                                                "3 days"
+                                            ],
+                                            [
+                                                "IG-010",
+                                                "Boneless chicken",
+                                                "kg",
+                                                "8",
+                                                "20",
+                                                "Rana Poultry",
+                                                "1 day"
+                                            ],
+                                            [
+                                                "IG-011",
+                                                "Pistachio",
+                                                "kg",
+                                                "1",
+                                                "3",
+                                                "City Traders",
+                                                "2 days"
+                                            ],
+                                            [
+                                                "IG-012",
+                                                "Cake boxes",
+                                                "pcs",
+                                                "30",
+                                                "120",
+                                                "PackPro Packaging",
+                                                "4 days"
+                                            ]
+                                        ]
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": "DOC-CAT-002-PAGE-006",
+                            "name": "Page 6",
+                            "type": "page",
+                            "metadata": {
+                                "document_id": "DOC-CAT-002",
+                                "page_number": 6,
+                                "total_pages": 6,
+                                "content_type": "text",
+                                "section_path": [
+                                    "5. Ingredient Master List and Suppliers"
+                                ],
+                                "character_count": 228,
+                                "content": "SWEET CRUMBS BAKERY DOC-CAT-002\nPurchase approval limits and stock-adjustment rules are in DOC-POL-003, section 6. Supplier performance\nis reviewed every quarter.\nInternal use only | Fictional sample document for learning Page 6",
+                                "retrieval_text": "Document section: 5. Ingredient Master List and Suppliers\n\nSWEET CRUMBS BAKERY DOC-CAT-002\nPurchase approval limits and stock-adjustment rules are in DOC-POL-003, section 6. Supplier performance\nis reviewed every quarter.\nInternal use only | Fictional sample document for learning Page 6"
+                            },
+                            "children": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "DOC-POL-003",
+            "name": "03_Business_Policies_Admin_Panel_Guide.pdf",
+            "type": "document",
+            "metadata": {
+                "document_id": "DOC-POL-003",
+                "document_name": "03_Business_Policies_Admin_Panel_Guide.pdf",
+                "source_type": "pdf",
+                "total_pages": 7
+            },
+            "children": [
+                {
+                    "id": "DOC-POL-003-SECTION-Unclassified_Section",
+                    "name": "Unclassified Section",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-POL-003-PAGE-001",
+                            "name": "Page 1",
+                            "type": "page",
+                            "metadata": {
+                                "document_id": "DOC-POL-003",
+                                "page_number": 1,
+                                "total_pages": 7,
+                                "content_type": "text_and_tables",
+                                "section_path": [
+                                    "Unclassified Section"
+                                ],
+                                "character_count": 1004,
+                                "content": "SWEET CRUMBS BAKERY DOC-POL-003\nBusiness Policies & Admin Panel\nUser Guide\nRoles, customers, orders, refunds, discounts, invoices, purchasing, AI assistant\nrules and how-to guides\nDocument code DOC-POL-003\nVersion 3.0\nEffective date 01 October 2026\nOwner Owner / Admin\nStore hours 08:00 to 22:00 daily. Production starts at 05:00.\nSOP-OPS-001 (Operations and Food Safety SOP Manual); DOC-CAT-002 (Product Catalog,\nRelated documents Recipes and Allergen Guide)\nNote: Sweet Crumbs Bakery is a fictional business. All names, prices, limits and rules in this document are invented sample\ndata for building and testing a RAG application.\nContents\n1. Roles and Permissions\n2. Customer Management\n3. Order Management\n4. Returns and Refunds\n5. Pricing, Discounts and Invoices\n6. Inventory and Purchasing Policy\n7. Admin Panel How-To Guide\n8. AI Assistant Usage Policy\n9. Frequently Asked Questions (English and Roman Urdu)\n10. Escalation Contacts\nInternal use only | Fictional sample document for learning Page 1",
+                                "retrieval_text": "SWEET CRUMBS BAKERY DOC-POL-003\nBusiness Policies & Admin Panel\nUser Guide\nRoles, customers, orders, refunds, discounts, invoices, purchasing, AI assistant\nrules and how-to guides\nDocument code DOC-POL-003\nVersion 3.0\nEffective date 01 October 2026\nOwner Owner / Admin\nStore hours 08:00 to 22:00 daily. Production starts at 05:00.\nSOP-OPS-001 (Operations and Food Safety SOP Manual); DOC-CAT-002 (Product Catalog,\nRelated documents Recipes and Allergen Guide)\nNote: Sweet Crumbs Bakery is a fictional business. All names, prices, limits and rules in this document are invented sample\ndata for building and testing a RAG application.\nContents\n1. Roles and Permissions\n2. Customer Management\n3. Order Management\n4. Returns and Refunds\n5. Pricing, Discounts and Invoices\n6. Inventory and Purchasing Policy\n7. Admin Panel How-To Guide\n8. AI Assistant Usage Policy\n9. Frequently Asked Questions (English and Roman Urdu)\n10. Escalation Contacts\nInternal use only | Fictional sample document for learning Page 1\n\nEXTRACTED TABLES:\nDocument code | DOC-POL-003\nVersion | 3.0\nEffective date | 01 October 2026\nOwner | Owner / Admin\nStore hours | 08:00 to 22:00 daily. Production starts at 05:00.\nRelated documents | SOP-OPS-001 (Operations and Food Safety SOP Manual); DOC-CAT-002 (Product Catalog,\nRecipes and Allergen Guide)"
+                            },
+                            "children": [
+                                {
+                                    "id": "DOC-POL-003-PAGE-001-TABLE-1",
+                                    "name": "Table 1",
+                                    "type": "table",
+                                    "metadata": {
+                                        "table_index": 1,
+                                        "bbox": [
+                                            56.692909240722656,
+                                            255.22836303710938,
+                                            538.5827026367188,
+                                            392.2283630371094
+                                        ],
+                                        "rows": [
+                                            [
+                                                "Document code",
+                                                "DOC-POL-003"
+                                            ],
+                                            [
+                                                "Version",
+                                                "3.0"
+                                            ],
+                                            [
+                                                "Effective date",
+                                                "01 October 2026"
+                                            ],
+                                            [
+                                                "Owner",
+                                                "Owner / Admin"
+                                            ],
+                                            [
+                                                "Store hours",
+                                                "08:00 to 22:00 daily. Production starts at 05:00."
+                                            ],
+                                            [
+                                                "Related documents",
+                                                "SOP-OPS-001 (Operations and Food Safety SOP Manual); DOC-CAT-002 (Product Catalog,\nRecipes and Allergen Guide)"
+                                            ]
+                                        ]
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-POL-003-SECTION-2._Customer_Management",
+                    "name": "2. Customer Management",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-POL-003-SECTION-2._Customer_Management-2.3_Privacy_and_personal_data",
+                            "name": "2.3 Privacy and personal data",
+                            "type": "section",
+                            "metadata": {},
+                            "children": [
+                                {
+                                    "id": "DOC-POL-003-PAGE-002",
+                                    "name": "Page 2",
+                                    "type": "page",
+                                    "metadata": {
+                                        "document_id": "DOC-POL-003",
+                                        "page_number": 2,
+                                        "total_pages": 7,
+                                        "content_type": "text_and_tables",
+                                        "section_path": [
+                                            "2. Customer Management",
+                                            "2.3 Privacy and personal data"
+                                        ],
+                                        "character_count": 2175,
+                                        "content": "SWEET CRUMBS BAKERY DOC-POL-003\n1. Roles and Permissions\nEvery Admin Panel user has one role. Permissions are enforced by the system and not by the AI assistant.\nPermission Owner/Admin Manager Cashier Inventory Clerk Baker\nView customers Yes Yes Yes No No\nCreate or edit customers Yes Yes Yes No No\nDelete customers Yes No No No No\nCreate orders Yes Yes Yes No No\nCancel orders Yes Yes No No No\nView production list Yes Yes Yes No Yes\nCreate invoices Yes Yes Yes No No\nVoid invoices Yes Yes No No No\nStock-in and waste entry Yes Yes No Yes No\nRaise purchase draft Yes Yes No Yes No\nApprove purchase draft Yes Yes (limit applies) No No No\nView sales reports Yes Yes No No No\n2. Customer Management\n2.1 Registering customers\nEach customer record contains full name, mobile number (required), email (optional), delivery address,\nallergy notes and customer type. The system checks the mobile number to avoid duplicate records. Search\nfor an existing customer before creating a new one.\nCustomer type Description Benefits\nRegular Walk-in or online individual customer Loyalty points\n10% discount on bread and rolls when monthly\nWholesale Shop, cafe or company buying regularly purchases exceed PKR 20,000; credit terms of 15 days\nafter approval\nEvent One-time large or corporate event Bulk order handling (section 3.1)\n2.2 Loyalty points\nRegular customers earn 1 point for every PKR 100 spent (after discount, before tax). 100 points can be\nredeemed for a PKR 100 discount. Points expire 12 months after they are earned.\n2.3 Privacy and personal data\n• Customer phone numbers, addresses and CNIC numbers are personal data. They are visible only to\nroles with customer access.\n• Never share one customer's details with another person. Never read out a phone number to anyone who\nis not the account holder.\n• The AI assistant must never reveal phone numbers, addresses, CNIC or payment details in its answers.\n• A customer may ask for their data to be deleted. Only the Owner/Admin can delete a customer and it\nmust be done within 7 days of the request. Invoices are kept for accounting, but personal identifiers are\nInternal use only | Fictional sample document for learning Page 2",
+                                        "retrieval_text": "Document section: 2. Customer Management > 2.3 Privacy and personal data\n\nSWEET CRUMBS BAKERY DOC-POL-003\n1. Roles and Permissions\nEvery Admin Panel user has one role. Permissions are enforced by the system and not by the AI assistant.\nPermission Owner/Admin Manager Cashier Inventory Clerk Baker\nView customers Yes Yes Yes No No\nCreate or edit customers Yes Yes Yes No No\nDelete customers Yes No No No No\nCreate orders Yes Yes Yes No No\nCancel orders Yes Yes No No No\nView production list Yes Yes Yes No Yes\nCreate invoices Yes Yes Yes No No\nVoid invoices Yes Yes No No No\nStock-in and waste entry Yes Yes No Yes No\nRaise purchase draft Yes Yes No Yes No\nApprove purchase draft Yes Yes (limit applies) No No No\nView sales reports Yes Yes No No No\n2. Customer Management\n2.1 Registering customers\nEach customer record contains full name, mobile number (required), email (optional), delivery address,\nallergy notes and customer type. The system checks the mobile number to avoid duplicate records. Search\nfor an existing customer before creating a new one.\nCustomer type Description Benefits\nRegular Walk-in or online individual customer Loyalty points\n10% discount on bread and rolls when monthly\nWholesale Shop, cafe or company buying regularly purchases exceed PKR 20,000; credit terms of 15 days\nafter approval\nEvent One-time large or corporate event Bulk order handling (section 3.1)\n2.2 Loyalty points\nRegular customers earn 1 point for every PKR 100 spent (after discount, before tax). 100 points can be\nredeemed for a PKR 100 discount. Points expire 12 months after they are earned.\n2.3 Privacy and personal data\n• Customer phone numbers, addresses and CNIC numbers are personal data. They are visible only to\nroles with customer access.\n• Never share one customer's details with another person. Never read out a phone number to anyone who\nis not the account holder.\n• The AI assistant must never reveal phone numbers, addresses, CNIC or payment details in its answers.\n• A customer may ask for their data to be deleted. Only the Owner/Admin can delete a customer and it\nmust be done within 7 days of the request. Invoices are kept for accounting, but personal identifiers are\nInternal use only | Fictional sample document for learning Page 2\n\nEXTRACTED TABLES:\nPermission | Owner/Admin | Manager | Cashier | Inventory Clerk | Baker\nView customers | Yes | Yes | Yes | No | No\nCreate or edit customers | Yes | Yes | Yes | No | No\nDelete customers | Yes | No | No | No | No\nCreate orders | Yes | Yes | Yes | No | No\nCancel orders | Yes | Yes | No | No | No\nView production list | Yes | Yes | Yes | No | Yes\nCreate invoices | Yes | Yes | Yes | No | No\nVoid invoices | Yes | Yes | No | No | No\nStock-in and waste entry | Yes | Yes | No | Yes | No\nRaise purchase draft | Yes | Yes | No | Yes | No\nApprove purchase draft | Yes | Yes (limit applies) | No | No | No\nView sales reports | Yes | Yes | No | No | No\n\nCustomer type | Description | Benefits\nRegular | Walk-in or online individual customer | Loyalty points\nWholesale | Shop, cafe or company buying regularly | 10% discount on bread and rolls when monthly\npurchases exceed PKR 20,000; credit terms of 15 days\nafter approval\nEvent | One-time large or corporate event | Bulk order handling (section 3.1)"
+                                    },
+                                    "children": [
+                                        {
+                                            "id": "DOC-POL-003-PAGE-002-TABLE-1",
+                                            "name": "Table 1",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 1,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    113.3621826171875,
+                                                    538.5827026367188,
+                                                    360.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Permission",
+                                                        "Owner/Admin",
+                                                        "Manager",
+                                                        "Cashier",
+                                                        "Inventory Clerk",
+                                                        "Baker"
+                                                    ],
+                                                    [
+                                                        "View customers",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "Create or edit customers",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "Delete customers",
+                                                        "Yes",
+                                                        "No",
+                                                        "No",
+                                                        "No",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "Create orders",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "Cancel orders",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "No",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "View production list",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "Yes"
+                                                    ],
+                                                    [
+                                                        "Create invoices",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "Void invoices",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "No",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "Stock-in and waste entry",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "Yes",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "Raise purchase draft",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "Yes",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "Approve purchase draft",
+                                                        "Yes",
+                                                        "Yes (limit applies)",
+                                                        "No",
+                                                        "No",
+                                                        "No"
+                                                    ],
+                                                    [
+                                                        "View sales reports",
+                                                        "Yes",
+                                                        "Yes",
+                                                        "No",
+                                                        "No",
+                                                        "No"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "id": "DOC-POL-003-PAGE-002-TABLE-2",
+                                            "name": "Table 2",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 2,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    480.3621826171875,
+                                                    538.5827026367188,
+                                                    578.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Customer type",
+                                                        "Description",
+                                                        "Benefits"
+                                                    ],
+                                                    [
+                                                        "Regular",
+                                                        "Walk-in or online individual customer",
+                                                        "Loyalty points"
+                                                    ],
+                                                    [
+                                                        "Wholesale",
+                                                        "Shop, cafe or company buying regularly",
+                                                        "10% discount on bread and rolls when monthly\npurchases exceed PKR 20,000; credit terms of 15 days\nafter approval"
+                                                    ],
+                                                    [
+                                                        "Event",
+                                                        "One-time large or corporate event",
+                                                        "Bulk order handling (section 3.1)"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-POL-003-SECTION-3._Order_Management",
+                    "name": "3. Order Management",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-POL-003-SECTION-3._Order_Management-3.4_Advance_payment",
+                            "name": "3.4 Advance payment",
+                            "type": "section",
+                            "metadata": {},
+                            "children": [
+                                {
+                                    "id": "DOC-POL-003-PAGE-003",
+                                    "name": "Page 3",
+                                    "type": "page",
+                                    "metadata": {
+                                        "document_id": "DOC-POL-003",
+                                        "page_number": 3,
+                                        "total_pages": 7,
+                                        "content_type": "text_and_tables",
+                                        "section_path": [
+                                            "3. Order Management",
+                                            "3.4 Advance payment"
+                                        ],
+                                        "character_count": 1589,
+                                        "content": "SWEET CRUMBS BAKERY DOC-POL-003\nremoved.\n3. Order Management\n3.1 Order types\nType Definition\nWalk-in Bought and paid at the counter\nPhone or online Placed by phone, WhatsApp or website\nCustom cake Cake with a special design, size above 1 lb, message or photo\nBulk or event More than 20 pieces of any item, or total above PKR 15,000\n3.2 Order status lifecycle\nStatus Meaning Who can set it\nPending Order received, not yet confirmed or paid System / Cashier\nConfirmed Accepted, and advance payment received where required Cashier / Manager\nIn Production Baker has started preparing the order Baker / Manager\nReady Packed and waiting for pickup or dispatch Baker / Cashier\nOut for Delivery With the delivery rider Cashier / Manager\nCompleted Delivered or picked up by the customer Cashier / Manager\nCancelled Cancelled before completion (see 3.5) Manager / Owner\nRefunded Money returned to the customer (see section 4) Manager / Owner\n3.3 Lead times and cut-off\nOrder Minimum notice\nStandard catalog items (same-day) Order before 14:00 for same-day delivery\nCustom cake 48 hours\nPhoto cake 72 hours\nBulk or event order 3 days\nEvent order above PKR 50,000 7 days\n3.4 Advance payment\n• Custom cake: 50% advance at confirmation, balance before or at delivery.\n• Bulk or event order: 50% advance at confirmation, balance on delivery.\n• Cash on delivery is allowed only for orders below PKR 10,000. Larger orders need full or advance\npayment.\n• Accepted payment methods: cash, debit or credit card, bank transfer and mobile wallet.\nInternal use only | Fictional sample document for learning Page 3",
+                                        "retrieval_text": "Document section: 3. Order Management > 3.4 Advance payment\n\nSWEET CRUMBS BAKERY DOC-POL-003\nremoved.\n3. Order Management\n3.1 Order types\nType Definition\nWalk-in Bought and paid at the counter\nPhone or online Placed by phone, WhatsApp or website\nCustom cake Cake with a special design, size above 1 lb, message or photo\nBulk or event More than 20 pieces of any item, or total above PKR 15,000\n3.2 Order status lifecycle\nStatus Meaning Who can set it\nPending Order received, not yet confirmed or paid System / Cashier\nConfirmed Accepted, and advance payment received where required Cashier / Manager\nIn Production Baker has started preparing the order Baker / Manager\nReady Packed and waiting for pickup or dispatch Baker / Cashier\nOut for Delivery With the delivery rider Cashier / Manager\nCompleted Delivered or picked up by the customer Cashier / Manager\nCancelled Cancelled before completion (see 3.5) Manager / Owner\nRefunded Money returned to the customer (see section 4) Manager / Owner\n3.3 Lead times and cut-off\nOrder Minimum notice\nStandard catalog items (same-day) Order before 14:00 for same-day delivery\nCustom cake 48 hours\nPhoto cake 72 hours\nBulk or event order 3 days\nEvent order above PKR 50,000 7 days\n3.4 Advance payment\n• Custom cake: 50% advance at confirmation, balance before or at delivery.\n• Bulk or event order: 50% advance at confirmation, balance on delivery.\n• Cash on delivery is allowed only for orders below PKR 10,000. Larger orders need full or advance\npayment.\n• Accepted payment methods: cash, debit or credit card, bank transfer and mobile wallet.\nInternal use only | Fictional sample document for learning Page 3\n\nEXTRACTED TABLES:\nType | Definition\nWalk-in | Bought and paid at the counter\nPhone or online | Placed by phone, WhatsApp or website\nCustom cake | Cake with a special design, size above 1 lb, message or photo\nBulk or event | More than 20 pieces of any item, or total above PKR 15,000\n\nStatus | Meaning | Who can set it\nPending | Order received, not yet confirmed or paid | System / Cashier\nConfirmed | Accepted, and advance payment received where required | Cashier / Manager\nIn Production | Baker has started preparing the order | Baker / Manager\nReady | Packed and waiting for pickup or dispatch | Baker / Cashier\nOut for Delivery | With the delivery rider | Cashier / Manager\nCompleted | Delivered or picked up by the customer | Cashier / Manager\nCancelled | Cancelled before completion (see 3.5) | Manager / Owner\nRefunded | Money returned to the customer (see section 4) | Manager / Owner\n\nOrder | Minimum notice\nStandard catalog items (same-day) | Order before 14:00 for same-day delivery\nCustom cake | 48 hours\nPhoto cake | 72 hours\nBulk or event order | 3 days\nEvent order above PKR 50,000 | 7 days"
+                                    },
+                                    "children": [
+                                        {
+                                            "id": "DOC-POL-003-PAGE-003-TABLE-1",
+                                            "name": "Table 1",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 1,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    151.3621826171875,
+                                                    538.5827026367188,
+                                                    246.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Type",
+                                                        "Definition"
+                                                    ],
+                                                    [
+                                                        "Walk-in",
+                                                        "Bought and paid at the counter"
+                                                    ],
+                                                    [
+                                                        "Phone or online",
+                                                        "Placed by phone, WhatsApp or website"
+                                                    ],
+                                                    [
+                                                        "Custom cake",
+                                                        "Cake with a special design, size above 1 lb, message or photo"
+                                                    ],
+                                                    [
+                                                        "Bulk or event",
+                                                        "More than 20 pieces of any item, or total above PKR 15,000"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "id": "DOC-POL-003-PAGE-003-TABLE-2",
+                                            "name": "Table 2",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 2,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    284.3621826171875,
+                                                    538.5827026367188,
+                                                    455.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Status",
+                                                        "Meaning",
+                                                        "Who can set it"
+                                                    ],
+                                                    [
+                                                        "Pending",
+                                                        "Order received, not yet confirmed or paid",
+                                                        "System / Cashier"
+                                                    ],
+                                                    [
+                                                        "Confirmed",
+                                                        "Accepted, and advance payment received where required",
+                                                        "Cashier / Manager"
+                                                    ],
+                                                    [
+                                                        "In Production",
+                                                        "Baker has started preparing the order",
+                                                        "Baker / Manager"
+                                                    ],
+                                                    [
+                                                        "Ready",
+                                                        "Packed and waiting for pickup or dispatch",
+                                                        "Baker / Cashier"
+                                                    ],
+                                                    [
+                                                        "Out for Delivery",
+                                                        "With the delivery rider",
+                                                        "Cashier / Manager"
+                                                    ],
+                                                    [
+                                                        "Completed",
+                                                        "Delivered or picked up by the customer",
+                                                        "Cashier / Manager"
+                                                    ],
+                                                    [
+                                                        "Cancelled",
+                                                        "Cancelled before completion (see 3.5)",
+                                                        "Manager / Owner"
+                                                    ],
+                                                    [
+                                                        "Refunded",
+                                                        "Money returned to the customer (see section 4)",
+                                                        "Manager / Owner"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "id": "DOC-POL-003-PAGE-003-TABLE-3",
+                                            "name": "Table 3",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 3,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    493.3621826171875,
+                                                    538.5827026367188,
+                                                    607.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Order",
+                                                        "Minimum notice"
+                                                    ],
+                                                    [
+                                                        "Standard catalog items (same-day)",
+                                                        "Order before 14:00 for same-day delivery"
+                                                    ],
+                                                    [
+                                                        "Custom cake",
+                                                        "48 hours"
+                                                    ],
+                                                    [
+                                                        "Photo cake",
+                                                        "72 hours"
+                                                    ],
+                                                    [
+                                                        "Bulk or event order",
+                                                        "3 days"
+                                                    ],
+                                                    [
+                                                        "Event order above PKR 50,000",
+                                                        "7 days"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-POL-003-SECTION-5._Pricing,_Discounts_and_Invoices",
+                    "name": "5. Pricing, Discounts and Invoices",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-POL-003-SECTION-5._Pricing,_Discounts_and_Invoices-5.1_Discount_authority",
+                            "name": "5.1 Discount authority",
+                            "type": "section",
+                            "metadata": {},
+                            "children": [
+                                {
+                                    "id": "DOC-POL-003-PAGE-004",
+                                    "name": "Page 4",
+                                    "type": "page",
+                                    "metadata": {
+                                        "document_id": "DOC-POL-003",
+                                        "page_number": 4,
+                                        "total_pages": 7,
+                                        "content_type": "text_and_tables",
+                                        "section_path": [
+                                            "5. Pricing, Discounts and Invoices",
+                                            "5.1 Discount authority"
+                                        ],
+                                        "character_count": 2281,
+                                        "content": "SWEET CRUMBS BAKERY DOC-POL-003\n3.5 Cancellation policy\nWhen the customer cancels Result for a custom or advance-paid order\nMore than 48 hours before delivery Full refund of the advance\n24 to 48 hours before delivery 50% of the advance is refunded\nLess than 24 hours before delivery, or after status is In Advance is not refundable Production\nStandard same-day orders Free cancellation until status becomes In Production\nChanges to a custom cake design are allowed until 24 hours before delivery. A Manager can approve an\nexception and must write the reason in the order notes.\n3.6 Delivery\n• Delivery hours: 10:00 to 21:00. Standard delivery radius: 8 km from the bakery.\n• Delivery fee: PKR 200 for orders below PKR 3,000; free for orders of PKR 3,000 or more.\n• Between 8 km and 15 km: additional PKR 50 for each extra kilometre. No delivery beyond 15 km.\n• Cakes are delivered in a chilled box. If delivery is more than 60 minutes after the promised slot because\nof the bakery, the delivery fee is refunded.\n4. Returns and Refunds\nFood cannot be returned because of change of mind. A customer is eligible for a replacement or refund\nwhen the product is the wrong item, damaged, stale, undercooked, or contains a foreign object.\nProduct type Complaint must be reported within\nPerishable (cream cakes, savory items, fresh cream items) 2 hours of purchase or delivery\nOther items (bread, cookies, dry cakes, rusk) 24 hours of purchase or delivery\n• Online orders need a clear photo of the product and the label as evidence.\n• The customer chooses between replacement and refund.\n• Refunds go to the original payment method within 5 business days. Cash purchases are refunded in\ncash at the store or by bank transfer after Manager approval.\n• Refund approval: up to PKR 5,000 by Cashier; above PKR 5,000 up to PKR 20,000 by Manager; above\nPKR 20,000 by Owner/Admin.\n• If a customer reports illness or an allergic reaction, handle it as a high-severity incident under\nSOP-INC-008 before discussing refunds.\n5. Pricing, Discounts and Invoices\n5.1 Discount authority\nDiscount Who can approve\nUp to 5% Cashier\nAbove 5% and up to 15% Manager\nAbove 15% Owner/Admin\n• Every discount needs a reason recorded on the invoice.\nInternal use only | Fictional sample document for learning Page 4",
+                                        "retrieval_text": "Document section: 5. Pricing, Discounts and Invoices > 5.1 Discount authority\n\nSWEET CRUMBS BAKERY DOC-POL-003\n3.5 Cancellation policy\nWhen the customer cancels Result for a custom or advance-paid order\nMore than 48 hours before delivery Full refund of the advance\n24 to 48 hours before delivery 50% of the advance is refunded\nLess than 24 hours before delivery, or after status is In Advance is not refundable Production\nStandard same-day orders Free cancellation until status becomes In Production\nChanges to a custom cake design are allowed until 24 hours before delivery. A Manager can approve an\nexception and must write the reason in the order notes.\n3.6 Delivery\n• Delivery hours: 10:00 to 21:00. Standard delivery radius: 8 km from the bakery.\n• Delivery fee: PKR 200 for orders below PKR 3,000; free for orders of PKR 3,000 or more.\n• Between 8 km and 15 km: additional PKR 50 for each extra kilometre. No delivery beyond 15 km.\n• Cakes are delivered in a chilled box. If delivery is more than 60 minutes after the promised slot because\nof the bakery, the delivery fee is refunded.\n4. Returns and Refunds\nFood cannot be returned because of change of mind. A customer is eligible for a replacement or refund\nwhen the product is the wrong item, damaged, stale, undercooked, or contains a foreign object.\nProduct type Complaint must be reported within\nPerishable (cream cakes, savory items, fresh cream items) 2 hours of purchase or delivery\nOther items (bread, cookies, dry cakes, rusk) 24 hours of purchase or delivery\n• Online orders need a clear photo of the product and the label as evidence.\n• The customer chooses between replacement and refund.\n• Refunds go to the original payment method within 5 business days. Cash purchases are refunded in\ncash at the store or by bank transfer after Manager approval.\n• Refund approval: up to PKR 5,000 by Cashier; above PKR 5,000 up to PKR 20,000 by Manager; above\nPKR 20,000 by Owner/Admin.\n• If a customer reports illness or an allergic reaction, handle it as a high-severity incident under\nSOP-INC-008 before discussing refunds.\n5. Pricing, Discounts and Invoices\n5.1 Discount authority\nDiscount Who can approve\nUp to 5% Cashier\nAbove 5% and up to 15% Manager\nAbove 15% Owner/Admin\n• Every discount needs a reason recorded on the invoice.\nInternal use only | Fictional sample document for learning Page 4\n\nEXTRACTED TABLES:\nWhen the customer cancels | Result for a custom or advance-paid order\nMore than 48 hours before delivery | Full refund of the advance\n24 to 48 hours before delivery | 50% of the advance is refunded\nLess than 24 hours before delivery, or after status is In\nProduction | Advance is not refundable\nStandard same-day orders | Free cancellation until status becomes In Production\n\nProduct type | Complaint must be reported within\nPerishable (cream cakes, savory items, fresh cream items) | 2 hours of purchase or delivery\nOther items (bread, cookies, dry cakes, rusk) | 24 hours of purchase or delivery\n\nDiscount | Who can approve\nUp to 5% | Cashier\nAbove 5% and up to 15% | Manager\nAbove 15% | Owner/Admin"
+                                    },
+                                    "children": [
+                                        {
+                                            "id": "DOC-POL-003-PAGE-004-TABLE-1",
+                                            "name": "Table 1",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 1,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    87.3621826171875,
+                                                    538.5827026367188,
+                                                    193.3621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "When the customer cancels",
+                                                        "Result for a custom or advance-paid order"
+                                                    ],
+                                                    [
+                                                        "More than 48 hours before delivery",
+                                                        "Full refund of the advance"
+                                                    ],
+                                                    [
+                                                        "24 to 48 hours before delivery",
+                                                        "50% of the advance is refunded"
+                                                    ],
+                                                    [
+                                                        "Less than 24 hours before delivery, or after status is In\nProduction",
+                                                        "Advance is not refundable"
+                                                    ],
+                                                    [
+                                                        "Standard same-day orders",
+                                                        "Free cancellation until status becomes In Production"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "id": "DOC-POL-003-PAGE-004-TABLE-2",
+                                            "name": "Table 2",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 2,
+                                                "bbox": [
+                                                    56.692909240722656,
+                                                    414.8621826171875,
+                                                    538.5827026367188,
+                                                    471.8621826171875
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Product type",
+                                                        "Complaint must be reported within"
+                                                    ],
+                                                    [
+                                                        "Perishable (cream cakes, savory items, fresh cream items)",
+                                                        "2 hours of purchase or delivery"
+                                                    ],
+                                                    [
+                                                        "Other items (bread, cookies, dry cakes, rusk)",
+                                                        "24 hours of purchase or delivery"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        },
+                                        {
+                                            "id": "DOC-POL-003-PAGE-004-TABLE-3",
+                                            "name": "Table 3",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 3,
+                                                "bbox": [
+                                                    61.692909240722656,
+                                                    674.6657104492188,
+                                                    302.619140625,
+                                                    738.0576782226562
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Discount",
+                                                        "Who can approve"
+                                                    ],
+                                                    [
+                                                        "Up to 5%",
+                                                        "Cashier"
+                                                    ],
+                                                    [
+                                                        "Above 5% and up to 15%",
+                                                        "Manager"
+                                                    ],
+                                                    [
+                                                        "Above 15%",
+                                                        "Owner/Admin"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-POL-003-SECTION-6._Inventory_and_Purchasing_Policy",
+                    "name": "6. Inventory and Purchasing Policy",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-POL-003-SECTION-6._Inventory_and_Purchasing_Policy-6.3_Stock-in,_adjustments_and_counts",
+                            "name": "6.3 Stock-in, adjustments and counts",
+                            "type": "section",
+                            "metadata": {},
+                            "children": [
+                                {
+                                    "id": "DOC-POL-003-PAGE-005",
+                                    "name": "Page 5",
+                                    "type": "page",
+                                    "metadata": {
+                                        "document_id": "DOC-POL-003",
+                                        "page_number": 5,
+                                        "total_pages": 7,
+                                        "content_type": "text_and_tables",
+                                        "section_path": [
+                                            "6. Inventory and Purchasing Policy",
+                                            "6.3 Stock-in, adjustments and counts"
+                                        ],
+                                        "character_count": 2448,
+                                        "content": "SWEET CRUMBS BAKERY DOC-POL-003\n• Only one discount can be applied per invoice. Loyalty point redemption is the only exception.\n• Total discount on one invoice cannot exceed 20% without Owner/Admin approval.\n• Day-end markdown: bread and rolls (BR category) may be sold at 25% off after 19:00 on the day of\nproduction. Cakes and savory items are not included.\n5.2 Tax\nThe sales tax rate is set by the Admin in System Settings. In the training environment the sample rate is\n15%. Catalog prices exclude tax. Tax is calculated on the amount after discount, and delivery fee is added\nafter tax.\n5.3 Invoices\n• Invoice number format: INV-YYYY-NNNNN, for example INV-2026-00501. Credit notes use\nCN-YYYY-NNNNN.\n• An invoice shows customer, items with product codes, discount, tax, delivery fee, total and payment\nstatus.\n• Payment status values: Unpaid, Partially Paid, Paid, Refunded.\n• Invoices cannot be deleted. A Manager or Owner can void an invoice and must enter a reason.\nCorrections after payment use a credit note.\n• Retail invoices are due immediately. Wholesale invoices are due in 15 days; a reminder is sent on day 15\nand new credit orders are paused at 30 days overdue.\n6. Inventory and Purchasing Policy\n6.1 Reorder rule\nWhen stock of an ingredient or product is at or below its reorder level (see DOC-CAT-002, section 5), the\nInventory Clerk raises a purchase draft. Order quantity = par level minus current stock. Example: flour has a\nreorder level of 30 kg and a par level of 100 kg; if 18 kg remain, the draft quantity is 82 kg.\n6.2 Purchase approval limits\nPurchase draft total Approval needed\nUp to PKR 50,000 Manager\nAbove PKR 50,000 Owner/Admin\nA purchase draft is only a draft. It does not become a purchase order until a human approver approves it in\nthe Admin Panel. The person who raises a draft cannot approve it.\n6.3 Stock-in, adjustments and counts\n• Stock-in is entered on the day of delivery. A quantity difference above 5% from the purchase order must\nbe reported to the Manager.\n• Manual stock adjustments need a reason code: EXP (expired), DAM (damaged), PRD (production loss),\nQLT (quality rejection), THF (theft or unknown loss), CNT (count correction).\n• An adjustment or waste entry worth more than PKR 5,000 needs Manager approval.\n• A full physical stock count is done on the last Sunday of every month. A variance above 2% must be\ninvestigated.\nInternal use only | Fictional sample document for learning Page 5",
+                                        "retrieval_text": "Document section: 6. Inventory and Purchasing Policy > 6.3 Stock-in, adjustments and counts\n\nSWEET CRUMBS BAKERY DOC-POL-003\n• Only one discount can be applied per invoice. Loyalty point redemption is the only exception.\n• Total discount on one invoice cannot exceed 20% without Owner/Admin approval.\n• Day-end markdown: bread and rolls (BR category) may be sold at 25% off after 19:00 on the day of\nproduction. Cakes and savory items are not included.\n5.2 Tax\nThe sales tax rate is set by the Admin in System Settings. In the training environment the sample rate is\n15%. Catalog prices exclude tax. Tax is calculated on the amount after discount, and delivery fee is added\nafter tax.\n5.3 Invoices\n• Invoice number format: INV-YYYY-NNNNN, for example INV-2026-00501. Credit notes use\nCN-YYYY-NNNNN.\n• An invoice shows customer, items with product codes, discount, tax, delivery fee, total and payment\nstatus.\n• Payment status values: Unpaid, Partially Paid, Paid, Refunded.\n• Invoices cannot be deleted. A Manager or Owner can void an invoice and must enter a reason.\nCorrections after payment use a credit note.\n• Retail invoices are due immediately. Wholesale invoices are due in 15 days; a reminder is sent on day 15\nand new credit orders are paused at 30 days overdue.\n6. Inventory and Purchasing Policy\n6.1 Reorder rule\nWhen stock of an ingredient or product is at or below its reorder level (see DOC-CAT-002, section 5), the\nInventory Clerk raises a purchase draft. Order quantity = par level minus current stock. Example: flour has a\nreorder level of 30 kg and a par level of 100 kg; if 18 kg remain, the draft quantity is 82 kg.\n6.2 Purchase approval limits\nPurchase draft total Approval needed\nUp to PKR 50,000 Manager\nAbove PKR 50,000 Owner/Admin\nA purchase draft is only a draft. It does not become a purchase order until a human approver approves it in\nthe Admin Panel. The person who raises a draft cannot approve it.\n6.3 Stock-in, adjustments and counts\n• Stock-in is entered on the day of delivery. A quantity difference above 5% from the purchase order must\nbe reported to the Manager.\n• Manual stock adjustments need a reason code: EXP (expired), DAM (damaged), PRD (production loss),\nQLT (quality rejection), THF (theft or unknown loss), CNT (count correction).\n• An adjustment or waste entry worth more than PKR 5,000 needs Manager approval.\n• A full physical stock count is done on the last Sunday of every month. A variance above 2% must be\ninvestigated.\nInternal use only | Fictional sample document for learning Page 5\n\nEXTRACTED TABLES:\nPurchase draft total | Approval needed\nUp to PKR 50,000 | Manager\nAbove PKR 50,000 | Owner/Admin"
+                                    },
+                                    "children": [
+                                        {
+                                            "id": "DOC-POL-003-PAGE-005-TABLE-1",
+                                            "name": "Table 1",
+                                            "type": "table",
+                                            "metadata": {
+                                                "table_index": 1,
+                                                "bbox": [
+                                                    61.692909240722656,
+                                                    511.1656799316406,
+                                                    357.42510986328125,
+                                                    556.628662109375
+                                                ],
+                                                "rows": [
+                                                    [
+                                                        "Purchase draft total",
+                                                        "Approval needed"
+                                                    ],
+                                                    [
+                                                        "Up to PKR 50,000",
+                                                        "Manager"
+                                                    ],
+                                                    [
+                                                        "Above PKR 50,000",
+                                                        "Owner/Admin"
+                                                    ]
+                                                ]
+                                            },
+                                            "children": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-POL-003-SECTION-8._AI_Assistant_Usage_Policy",
+                    "name": "8. AI Assistant Usage Policy",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-POL-003-SECTION-8._AI_Assistant_Usage_Policy-8.2_What_the_assistant_must_not_do",
+                            "name": "8.2 What the assistant must not do",
+                            "type": "section",
+                            "metadata": {},
+                            "children": [
+                                {
+                                    "id": "DOC-POL-003-PAGE-006",
+                                    "name": "Page 6",
+                                    "type": "page",
+                                    "metadata": {
+                                        "document_id": "DOC-POL-003",
+                                        "page_number": 6,
+                                        "total_pages": 7,
+                                        "content_type": "text",
+                                        "section_path": [
+                                            "8. AI Assistant Usage Policy",
+                                            "8.2 What the assistant must not do"
+                                        ],
+                                        "character_count": 1976,
+                                        "content": "SWEET CRUMBS BAKERY DOC-POL-003\n7. Admin Panel How-To Guide\n7.1 Add a new customer\n1. Open Customers and search by mobile number.\n2. If no record exists, click Add Customer.\n3. Enter name, mobile number, address and any allergy notes. Choose the customer type.\n4. Click Save. The customer ID is generated automatically.\n7.2 Create an order\n1. Open Orders and click New Order.\n2. Select the customer, then add products by code or name.\n3. Choose order type, delivery date and time. The system warns if lead time is too short.\n4. Record advance payment if required, then click Confirm. The status becomes Confirmed.\n7.3 Generate an invoice\n1. Open the order and click Create Invoice.\n2. Apply a discount only if allowed for your role (section 5.1).\n3. Check tax, delivery fee and total, then click Generate.\n4. Print or send the invoice. Payment status updates when payment is recorded.\n7.4 Record stock-in\n1. Open Inventory and click Stock-In.\n2. Select the supplier and ingredient code, then enter received quantity and expiry date.\n3. Attach the supplier invoice number and click Save.\n7.5 Daily closing checklist (22:00)\n• Reconcile cash drawer with the day's invoices.\n• Confirm expiry check and waste entries were completed (done at 20:00).\n• Check that tomorrow's custom cake orders are in the production list.\n• Confirm all fridge and freezer temperatures were recorded.\n• Lock the cash drawer and switch off ovens and display lights.\n8. AI Assistant Usage Policy\n8.1 What the assistant can do\n• Answer questions about SOPs, recipes, allergens, prices and policies using these documents, and cite\nthe document and section.\n• Look up live data through approved read-only tools: low stock, product stock, order status, invoice details\nand sales summaries.\n• Prepare a purchase draft for human approval.\n8.2 What the assistant must not do\n• Reveal customer phone numbers, addresses, CNIC or payment details.\nInternal use only | Fictional sample document for learning Page 6",
+                                        "retrieval_text": "Document section: 8. AI Assistant Usage Policy > 8.2 What the assistant must not do\n\nSWEET CRUMBS BAKERY DOC-POL-003\n7. Admin Panel How-To Guide\n7.1 Add a new customer\n1. Open Customers and search by mobile number.\n2. If no record exists, click Add Customer.\n3. Enter name, mobile number, address and any allergy notes. Choose the customer type.\n4. Click Save. The customer ID is generated automatically.\n7.2 Create an order\n1. Open Orders and click New Order.\n2. Select the customer, then add products by code or name.\n3. Choose order type, delivery date and time. The system warns if lead time is too short.\n4. Record advance payment if required, then click Confirm. The status becomes Confirmed.\n7.3 Generate an invoice\n1. Open the order and click Create Invoice.\n2. Apply a discount only if allowed for your role (section 5.1).\n3. Check tax, delivery fee and total, then click Generate.\n4. Print or send the invoice. Payment status updates when payment is recorded.\n7.4 Record stock-in\n1. Open Inventory and click Stock-In.\n2. Select the supplier and ingredient code, then enter received quantity and expiry date.\n3. Attach the supplier invoice number and click Save.\n7.5 Daily closing checklist (22:00)\n• Reconcile cash drawer with the day's invoices.\n• Confirm expiry check and waste entries were completed (done at 20:00).\n• Check that tomorrow's custom cake orders are in the production list.\n• Confirm all fridge and freezer temperatures were recorded.\n• Lock the cash drawer and switch off ovens and display lights.\n8. AI Assistant Usage Policy\n8.1 What the assistant can do\n• Answer questions about SOPs, recipes, allergens, prices and policies using these documents, and cite\nthe document and section.\n• Look up live data through approved read-only tools: low stock, product stock, order status, invoice details\nand sales summaries.\n• Prepare a purchase draft for human approval.\n8.2 What the assistant must not do\n• Reveal customer phone numbers, addresses, CNIC or payment details.\nInternal use only | Fictional sample document for learning Page 6"
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "DOC-POL-003-SECTION-10._Escalation_Contacts",
+                    "name": "10. Escalation Contacts",
+                    "type": "section",
+                    "metadata": {},
+                    "children": [
+                        {
+                            "id": "DOC-POL-003-PAGE-007",
+                            "name": "Page 7",
+                            "type": "page",
+                            "metadata": {
+                                "document_id": "DOC-POL-003",
+                                "page_number": 7,
+                                "total_pages": 7,
+                                "content_type": "text_and_tables",
+                                "section_path": [
+                                    "10. Escalation Contacts"
+                                ],
+                                "character_count": 2439,
+                                "content": "SWEET CRUMBS BAKERY DOC-POL-003\n• Change prices, approve discounts, approve its own purchase drafts, cancel orders or issue refunds\nwithout a human approver.\n• Give medical advice. For allergy questions it may only report what the allergen matrix states.\n• Guess. If the answer is not in the documents or tools, it must say that the information is not available.\n8.3 Access rules\n• Staff users can ask only what their role permits. A Cashier cannot ask for sales reports.\n• A customer-facing assistant can see only that customer's own orders and invoices, after verification.\n• All AI conversations and tool calls are logged and kept for 90 days for audit.\n9. Frequently Asked Questions (English and Roman Urdu)\nQuestion Answer\nStandard catalog items ka same-day order 14:00 se pehle hona chahiye.\nKya cake ka order usi din ho sakta hai? Custom cake ke liye 48 ghante aur photo cake ke liye 72 ghante pehle order\ndena zaroori hai.\nDelivery se 48 ghante se pehle cancel karein to poora advance wapas. 24 se 48 Order cancel karne par advance wapas ghante pehle 50% advance wapas. 24 ghante se kam ya In Production hone ke milta hai? baad advance wapas nahi hota.\nPKR 3,000 se kam ke order par PKR 200. PKR 3,000 ya zyada par delivery free. Delivery charges kitne hain? 8 km se 15 km tak har extra km par PKR 50. 15 km se door delivery nahi hoti.\n2 ghante ke andar bakery ko batayein aur photo bhejein. Replacement ya refund Cream cake kharab nikla to kya karein? mil sakta hai.\nKya Gluten-Free cake celiac patient ke Nahi. CK-005 mein gandum nahi hota, lekin shared kitchen ki wajah se gluten ke\nliye safe hai? nishan aa sakte hain, is liye celiac patients ke liye munasib nahi.\nWhat is the maximum discount a cashier A Cashier can approve up to 5%. A Manager can approve up to 15%. Above\ncan give? 15% needs the Owner/Admin.\nThe Owner/Admin, because purchases above PKR 50,000 need Owner/Admin Who approves a PKR 70,000 purchase? approval.\nHow long are invoices for wholesale 15 days. A reminder is sent on day 15 and new credit orders pause at 30 days\ncustomers due? overdue.\n10. Escalation Contacts\nSituation Contact Extension\nShift problem, refund above PKR 5,000, order exceptions Duty Manager 101\nFood safety incident or allergic reaction Quality Manager and Owner 102\nAdmin Panel or system errors System Administrator 103\nSupplier delivery problems Inventory Clerk 104\nInternal use only | Fictional sample document for learning Page 7",
+                                "retrieval_text": "Document section: 10. Escalation Contacts\n\nSWEET CRUMBS BAKERY DOC-POL-003\n• Change prices, approve discounts, approve its own purchase drafts, cancel orders or issue refunds\nwithout a human approver.\n• Give medical advice. For allergy questions it may only report what the allergen matrix states.\n• Guess. If the answer is not in the documents or tools, it must say that the information is not available.\n8.3 Access rules\n• Staff users can ask only what their role permits. A Cashier cannot ask for sales reports.\n• A customer-facing assistant can see only that customer's own orders and invoices, after verification.\n• All AI conversations and tool calls are logged and kept for 90 days for audit.\n9. Frequently Asked Questions (English and Roman Urdu)\nQuestion Answer\nStandard catalog items ka same-day order 14:00 se pehle hona chahiye.\nKya cake ka order usi din ho sakta hai? Custom cake ke liye 48 ghante aur photo cake ke liye 72 ghante pehle order\ndena zaroori hai.\nDelivery se 48 ghante se pehle cancel karein to poora advance wapas. 24 se 48 Order cancel karne par advance wapas ghante pehle 50% advance wapas. 24 ghante se kam ya In Production hone ke milta hai? baad advance wapas nahi hota.\nPKR 3,000 se kam ke order par PKR 200. PKR 3,000 ya zyada par delivery free. Delivery charges kitne hain? 8 km se 15 km tak har extra km par PKR 50. 15 km se door delivery nahi hoti.\n2 ghante ke andar bakery ko batayein aur photo bhejein. Replacement ya refund Cream cake kharab nikla to kya karein? mil sakta hai.\nKya Gluten-Free cake celiac patient ke Nahi. CK-005 mein gandum nahi hota, lekin shared kitchen ki wajah se gluten ke\nliye safe hai? nishan aa sakte hain, is liye celiac patients ke liye munasib nahi.\nWhat is the maximum discount a cashier A Cashier can approve up to 5%. A Manager can approve up to 15%. Above\ncan give? 15% needs the Owner/Admin.\nThe Owner/Admin, because purchases above PKR 50,000 need Owner/Admin Who approves a PKR 70,000 purchase? approval.\nHow long are invoices for wholesale 15 days. A reminder is sent on day 15 and new credit orders pause at 30 days\ncustomers due? overdue.\n10. Escalation Contacts\nSituation Contact Extension\nShift problem, refund above PKR 5,000, order exceptions Duty Manager 101\nFood safety incident or allergic reaction Quality Manager and Owner 102\nAdmin Panel or system errors System Administrator 103\nSupplier delivery problems Inventory Clerk 104\nInternal use only | Fictional sample document for learning Page 7\n\nEXTRACTED TABLES:\nQuestion | Answer\nKya cake ka order usi din ho sakta hai? | Standard catalog items ka same-day order 14:00 se pehle hona chahiye.\nCustom cake ke liye 48 ghante aur photo cake ke liye 72 ghante pehle order\ndena zaroori hai.\nOrder cancel karne par advance wapas\nmilta hai? | Delivery se 48 ghante se pehle cancel karein to poora advance wapas. 24 se 48\nghante pehle 50% advance wapas. 24 ghante se kam ya In Production hone ke\nbaad advance wapas nahi hota.\nDelivery charges kitne hain? | PKR 3,000 se kam ke order par PKR 200. PKR 3,000 ya zyada par delivery free.\n8 km se 15 km tak har extra km par PKR 50. 15 km se door delivery nahi hoti.\nCream cake kharab nikla to kya karein? | 2 ghante ke andar bakery ko batayein aur photo bhejein. Replacement ya refund\nmil sakta hai.\nKya Gluten-Free cake celiac patient ke\nliye safe hai? | Nahi. CK-005 mein gandum nahi hota, lekin shared kitchen ki wajah se gluten ke\nnishan aa sakte hain, is liye celiac patients ke liye munasib nahi.\nWhat is the maximum discount a cashier\ncan give? | A Cashier can approve up to 5%. A Manager can approve up to 15%. Above\n15% needs the Owner/Admin.\nWho approves a PKR 70,000 purchase? | The Owner/Admin, because purchases above PKR 50,000 need Owner/Admin\napproval.\nHow long are invoices for wholesale\ncustomers due? | 15 days. A reminder is sent on day 15 and new credit orders pause at 30 days\noverdue.\n\nSituation | Contact | Extension\nShift problem, refund above PKR 5,000, order exceptions | Duty Manager | 101\nFood safety incident or allergic reaction | Quality Manager and Owner | 102\nAdmin Panel or system errors | System Administrator | 103\nSupplier delivery problems | Inventory Clerk | 104"
+                            },
+                            "children": [
+                                {
+                                    "id": "DOC-POL-003-PAGE-007-TABLE-1",
+                                    "name": "Table 1",
+                                    "type": "table",
+                                    "metadata": {
+                                        "table_index": 1,
+                                        "bbox": [
+                                            56.692909240722656,
+                                            254.8621826171875,
+                                            538.5827026367188,
+                                            535.8621826171875
+                                        ],
+                                        "rows": [
+                                            [
+                                                "Question",
+                                                "Answer"
+                                            ],
+                                            [
+                                                "Kya cake ka order usi din ho sakta hai?",
+                                                "Standard catalog items ka same-day order 14:00 se pehle hona chahiye.\nCustom cake ke liye 48 ghante aur photo cake ke liye 72 ghante pehle order\ndena zaroori hai."
+                                            ],
+                                            [
+                                                "Order cancel karne par advance wapas\nmilta hai?",
+                                                "Delivery se 48 ghante se pehle cancel karein to poora advance wapas. 24 se 48\nghante pehle 50% advance wapas. 24 ghante se kam ya In Production hone ke\nbaad advance wapas nahi hota."
+                                            ],
+                                            [
+                                                "Delivery charges kitne hain?",
+                                                "PKR 3,000 se kam ke order par PKR 200. PKR 3,000 ya zyada par delivery free.\n8 km se 15 km tak har extra km par PKR 50. 15 km se door delivery nahi hoti."
+                                            ],
+                                            [
+                                                "Cream cake kharab nikla to kya karein?",
+                                                "2 ghante ke andar bakery ko batayein aur photo bhejein. Replacement ya refund\nmil sakta hai."
+                                            ],
+                                            [
+                                                "Kya Gluten-Free cake celiac patient ke\nliye safe hai?",
+                                                "Nahi. CK-005 mein gandum nahi hota, lekin shared kitchen ki wajah se gluten ke\nnishan aa sakte hain, is liye celiac patients ke liye munasib nahi."
+                                            ],
+                                            [
+                                                "What is the maximum discount a cashier\ncan give?",
+                                                "A Cashier can approve up to 5%. A Manager can approve up to 15%. Above\n15% needs the Owner/Admin."
+                                            ],
+                                            [
+                                                "Who approves a PKR 70,000 purchase?",
+                                                "The Owner/Admin, because purchases above PKR 50,000 need Owner/Admin\napproval."
+                                            ],
+                                            [
+                                                "How long are invoices for wholesale\ncustomers due?",
+                                                "15 days. A reminder is sent on day 15 and new credit orders pause at 30 days\noverdue."
+                                            ]
+                                        ]
+                                    },
+                                    "children": []
+                                },
+                                {
+                                    "id": "DOC-POL-003-PAGE-007-TABLE-2",
+                                    "name": "Table 2",
+                                    "type": "table",
+                                    "metadata": {
+                                        "table_index": 2,
+                                        "bbox": [
+                                            56.692909240722656,
+                                            586.8621826171875,
+                                            538.5827026367188,
+                                            681.8621826171875
+                                        ],
+                                        "rows": [
+                                            [
+                                                "Situation",
+                                                "Contact",
+                                                "Extension"
+                                            ],
+                                            [
+                                                "Shift problem, refund above PKR 5,000, order exceptions",
+                                                "Duty Manager",
+                                                "101"
+                                            ],
+                                            [
+                                                "Food safety incident or allergic reaction",
+                                                "Quality Manager and Owner",
+                                                "102"
+                                            ],
+                                            [
+                                                "Admin Panel or system errors",
+                                                "System Administrator",
+                                                "103"
+                                            ],
+                                            [
+                                                "Supplier delivery problems",
+                                                "Inventory Clerk",
+                                                "104"
+                                            ]
+                                        ]
+                                    },
+                                    "children": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

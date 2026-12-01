@@ -1,0 +1,103 @@
+2026-11-26 22:22:38 | INFO | bakery_ai | Logging system initialized successfully.
+2026-11-26 22:22:38 | INFO | bakery_ai | Starting Bakery AI Service...
+2026-11-26 22:22:38 | INFO | bakery_ai | Connecting to MCP Server...
+2026-11-26 22:22:41 | INFO | bakery_ai | MCP Client connected successfully!
+2026-11-26 22:32:48 | INFO | bakery_ai.inventory_agent | Inventory agent execution started.
+2026-11-26 22:32:48 | INFO | bakery_ai.inventory_agent | MCP tools discovered successfully. Tool count: 1
+2026-11-26 22:32:48 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 1/5.
+2026-11-26 22:32:48 | INFO | bakery_ai.inventory_agent | Executing MCP tool: get_inventory
+2026-11-26 22:32:57 | INFO | bakery_ai.inventory_agent | MCP tool executed successfully: get_inventory
+2026-11-26 22:32:57 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 2/5.
+2026-11-26 22:32:57 | INFO | bakery_ai.inventory_agent | Inventory agent completed successfully after 2 round(s).
+2026-11-26 22:38:20 | INFO | bakery_ai | Shutting down Bakery AI Service...
+2026-11-26 22:38:21 | INFO | bakery_ai | MCP Client disconnected successfully.
+2026-11-27 01:45:36 | INFO | bakery_ai | Logging system initialized successfully.
+2026-11-27 01:45:36 | INFO | bakery_ai | Starting Bakery AI Service...
+2026-11-27 01:45:36 | INFO | bakery_ai | Connecting to MCP Server...
+2026-11-27 01:45:41 | INFO | bakery_ai | MCP Client connected successfully!
+2026-11-27 01:46:16 | INFO | bakery_ai.inventory_agent | Inventory agent execution started.
+2026-11-27 01:46:16 | INFO | bakery_ai.inventory_agent | MCP tools discovered successfully. Tool count: 1
+2026-11-27 01:46:16 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 1/5.
+2026-11-27 01:46:16 | INFO | bakery_ai.inventory_agent | Executing MCP tool: get_inventory
+2026-11-27 01:46:26 | INFO | bakery_ai.inventory_agent | MCP tool executed successfully: get_inventory
+2026-11-27 01:46:26 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 2/5.
+2026-11-27 01:46:27 | INFO | bakery_ai.inventory_agent | Executing MCP tool: get_inventory
+2026-11-27 01:46:31 | INFO | bakery_ai.inventory_agent | MCP tool executed successfully: get_inventory
+2026-11-27 01:46:31 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 3/5.
+2026-11-27 01:46:32 | INFO | bakery_ai.inventory_accuracy | Inventory answer passed stock and price validation.
+2026-11-27 01:46:32 | INFO | bakery_ai.inventory_agent | Inventory agent completed successfully after 3 round(s).
+2026-11-27 02:33:39 | INFO | bakery_ai | Shutting down Bakery AI Service...
+2026-11-27 02:33:42 | INFO | bakery_ai | MCP Client disconnected successfully.
+2026-11-30 23:04:34 | INFO | bakery_ai | Logging system initialized successfully.
+2026-11-30 23:04:34 | INFO | bakery_ai | Starting Bakery AI Service...
+2026-11-30 23:04:34 | INFO | bakery_ai | Connecting to MCP Server...
+2026-11-30 23:04:44 | INFO | bakery_ai | MCP Client connected successfully!
+2026-11-30 23:12:41 | INFO | bakery_ai.rag_pipeline | Starting RAG pipeline for query: What is the price of Chocolate Fudge Cake?
+2026-11-30 23:12:41 | INFO | bakery_ai.rag_pipeline | Step 1: Retrieving candidate records.
+2026-11-30 23:12:41 | INFO | bakery_ai.rag_pipeline | Retrieved 1 candidate records.
+2026-11-30 23:12:41 | INFO | bakery_ai.rag_pipeline | Step 2: Reranking candidate records.
+2026-11-30 23:12:41 | INFO | bakery_ai.reranker | Loading Cross-Encoder model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2026-11-30 23:12:50 | INFO | bakery_ai.reranker | Cross-Encoder model loaded successfully.
+2026-11-30 23:12:50 | INFO | bakery_ai.reranker | Reranking 1 documents for query: What is the price of Chocolate Fudge Cake?
+2026-11-30 23:12:52 | INFO | bakery_ai.reranker | Reranking completed. Returned 1 documents.
+2026-11-30 23:12:52 | INFO | bakery_ai.rag_pipeline | Reranking completed. Final records: 1
+2026-11-30 23:12:52 | INFO | bakery_ai.rag_pipeline | Step 3: Building LLM context.
+2026-11-30 23:12:52 | INFO | bakery_ai.rag_pipeline | Context built. Records used: 1, Characters: 355
+2026-11-30 23:12:52 | INFO | bakery_ai.rag_pipeline | Step 4: Registering source references.
+2026-11-30 23:12:52 | INFO | bakery_ai.rag_pipeline | Step 5: Generating grounded answer.
+2026-11-30 23:12:52 | INFO | bakery_ai.rag_pipeline | Step 6: Formatting answer and citations.
+2026-11-30 23:12:52 | INFO | bakery_ai.rag_pipeline | RAG pipeline completed successfully.
+2026-11-30 23:14:56 | INFO | bakery_ai.inventory_agent | Inventory agent execution started.
+2026-11-30 23:14:56 | INFO | bakery_ai.inventory_agent | MCP tools discovered successfully. Tool count: 1
+2026-11-30 23:14:56 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 1/5.
+2026-11-30 23:14:56 | INFO | bakery_ai.inventory_agent | Executing MCP tool: get_inventory
+2026-11-30 23:15:29 | INFO | bakery_ai.inventory_agent | MCP tool executed successfully: get_inventory
+2026-11-30 23:15:29 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 2/5.
+2026-11-30 23:15:30 | INFO | bakery_ai.inventory_accuracy | Inventory answer passed stock and price validation.
+2026-11-30 23:15:30 | INFO | bakery_ai.inventory_agent | Inventory agent completed successfully after 2 round(s).
+2026-11-30 23:41:02 | INFO | bakery_ai.rag_pipeline | Starting RAG pipeline for query: What are the ingredients of Milk Bread?
+2026-11-30 23:41:02 | INFO | bakery_ai.rag_pipeline | Step 1: Retrieving candidate records.
+2026-11-30 23:41:02 | INFO | bakery_ai.rag_pipeline | Retrieved 20 candidate records.
+2026-11-30 23:41:02 | INFO | bakery_ai.rag_pipeline | Step 2: Reranking candidate records.
+2026-11-30 23:41:02 | INFO | bakery_ai.reranker | Cross-Encoder model already loaded.
+2026-11-30 23:41:02 | INFO | bakery_ai.reranker | Reranking 20 documents for query: What are the ingredients of Milk Bread?
+2026-11-30 23:41:05 | INFO | bakery_ai.reranker | Reranking completed. Returned 5 documents.
+2026-11-30 23:41:05 | INFO | bakery_ai.rag_pipeline | Reranking completed. Final records: 5
+2026-11-30 23:41:05 | INFO | bakery_ai.rag_pipeline | Step 3: Building LLM context.
+2026-11-30 23:41:05 | INFO | bakery_ai.rag_pipeline | Context built. Records used: 1, Characters: 717
+2026-11-30 23:41:05 | INFO | bakery_ai.rag_pipeline | Step 4: Registering source references.
+2026-11-30 23:41:05 | INFO | bakery_ai.rag_pipeline | Step 5: Generating grounded answer.
+2026-11-30 23:41:06 | INFO | bakery_ai.rag_pipeline | Step 6: Formatting answer and citations.
+2026-11-30 23:41:06 | INFO | bakery_ai.rag_pipeline | RAG pipeline completed successfully.
+2026-11-30 23:41:48 | INFO | bakery_ai.inventory_agent | Inventory agent execution started.
+2026-11-30 23:41:48 | INFO | bakery_ai.inventory_agent | MCP tools discovered successfully. Tool count: 1
+2026-11-30 23:41:48 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 1/5.
+2026-11-30 23:41:49 | INFO | bakery_ai.inventory_agent | Executing MCP tool: get_inventory
+2026-11-30 23:41:55 | INFO | bakery_ai.inventory_agent | MCP tool executed successfully: get_inventory
+2026-11-30 23:41:55 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 2/5.
+2026-11-30 23:41:57 | INFO | bakery_ai.inventory_accuracy | Inventory answer passed stock and price validation.
+2026-11-30 23:41:57 | INFO | bakery_ai.inventory_agent | Inventory agent completed successfully after 2 round(s).
+2026-11-30 23:42:48 | INFO | bakery_ai.inventory_agent | Inventory agent execution started.
+2026-11-30 23:42:48 | INFO | bakery_ai.inventory_agent | MCP tools discovered successfully. Tool count: 1
+2026-11-30 23:42:48 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 1/5.
+2026-11-30 23:42:49 | INFO | bakery_ai.inventory_agent | Executing MCP tool: get_inventory
+2026-11-30 23:42:50 | INFO | bakery_ai.inventory_agent | MCP tool executed successfully: get_inventory
+2026-11-30 23:42:50 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 2/5.
+2026-11-30 23:42:51 | INFO | bakery_ai.inventory_agent | Executing MCP tool: get_inventory
+2026-11-30 23:42:51 | INFO | bakery_ai.inventory_agent | MCP tool executed successfully: get_inventory
+2026-11-30 23:42:51 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 3/5.
+2026-11-30 23:42:52 | INFO | bakery_ai.inventory_agent | Executing MCP tool: get_inventory
+2026-11-30 23:42:56 | INFO | bakery_ai.inventory_agent | MCP tool executed successfully: get_inventory
+2026-11-30 23:42:56 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 4/5.
+2026-11-30 23:42:58 | INFO | bakery_ai.inventory_accuracy | Inventory answer passed stock and price validation.
+2026-11-30 23:42:58 | INFO | bakery_ai.inventory_agent | Inventory agent completed successfully after 4 round(s).
+2026-11-30 23:43:11 | INFO | bakery_ai.inventory_agent | Inventory agent execution started.
+2026-11-30 23:43:11 | INFO | bakery_ai.inventory_agent | MCP tools discovered successfully. Tool count: 1
+2026-11-30 23:43:11 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 1/5.
+2026-11-30 23:43:11 | INFO | bakery_ai.inventory_agent | Executing MCP tool: get_inventory
+2026-11-30 23:43:12 | INFO | bakery_ai.inventory_agent | MCP tool executed successfully: get_inventory
+2026-11-30 23:43:12 | INFO | bakery_ai.inventory_agent | Starting inventory tool-calling round 2/5.
+2026-11-30 23:43:13 | INFO | bakery_ai.inventory_accuracy | Inventory answer passed stock and price validation.
+2026-11-30 23:43:13 | INFO | bakery_ai.inventory_agent | Inventory agent completed successfully after 2 round(s).
+2026-12-01 04:57:47 | INFO | bakery_ai | Shutting down Bakery AI Service...
+2026-12-01 04:57:55 | INFO | bakery_ai | MCP Client disconnected successfully.
